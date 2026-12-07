@@ -324,3 +324,41 @@ Both official indexes publish town-map references for areas including Orangi, Ba
 ### West–Keamari implication
 
 The dated KWSSIP district map independently depicts Keamari as a distinct western/coastal district and Karachi West as a separate western urban district. This corroborates the broad separation but does not resolve the exact shared boundary line. The current Commissioner's subdivision inventory remains the administrative checklist; no map image should be used to infer a precise boundary without vector/notification evidence.
+
+
+## Additional government GIS cross-checks — 2026-12-08
+
+### PDMA Sindh District Atlas: explicit historical boundary-vintage warning
+
+The current PDMA Sindh Hazard & Risk Atlases page exposes district-atlas downloads and states: **“District information of Karachi West also includes Keamari District.”**
+
+Source: https://pdma.gos.pk/hazard-risk-atlases/
+
+This is important evidence that at least one official disaster-management atlas uses an older Karachi West reporting geography that includes Keamari. It must not be interpreted as contradicting the Commissioner's current seven-district inventory; it demonstrates that government datasets can retain different administrative vintages or reporting groupings.
+
+**Rule:** never merge a PDMA Karachi West atlas layer with current seven-district polygons without identifying its publication date, map extent and administrative definition. It may be useful for historical hazard context, but not current district boundaries.
+
+### Reform Support Unit (RSU) Sindh school GIS
+
+The School Education & Literacy Department's RSU GIS page lists Karachi Central, East, Korangi, Malir, South and West, but does not list Keamari as a separate Karachi district in the visible selector.
+
+Source: https://rsusindh.gov.pk/programs/onlineGIS.php
+
+This is another administrative-vintage/portal-coverage warning. The page may reflect an older school-data grouping, not the current district structure. Do not use its district selector as a current boundary authority. Later, the portal may be investigated as a possible school-facility POI reference, subject to source date, coordinate precision, privacy and reuse terms.
+
+### Sindh P&D GIS
+
+The live P&D GIS page continues to state that its data is incomplete and that its boundaries use OCHA, with Keamari split from OSM.
+
+Source: https://pnd.gos.pk/gis-map
+
+This corroborates the mixed-source nature of the current planning map; it is not an independent official survey boundary.
+
+### Combined conclusion
+
+Three government portals now demonstrate why the boundary project needs explicit administrative-vintage metadata:
+- Commissioner Office: current published seven-district / 31-subdivision inventory, including separate West and Keamari.
+- PDMA atlas: at least one district-information product groups Keamari with Karachi West.
+- RSU school GIS: visible Karachi selector lists six districts and omits Keamari separately.
+
+These products serve different institutional purposes and cannot be treated as interchangeable geography. Keep them as separate dated reference layers until the current official polygon and effective notification are obtained.

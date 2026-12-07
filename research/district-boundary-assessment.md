@@ -231,3 +231,31 @@ Inspection of the published GeoJSON:
 5. Keep original OSM-derived data isolated from independently sourced official geometry and from game-world edits.
 
 The same project also publishes `karachi-network.geojson`, but its provenance README explicitly describes it as a manually simplified schematic of corridors, anchors and drainage—not a road extract. It is unsuitable for routing, surveying, travel-time estimation, or street-level geometry. Do not treat it as a substitute for OSM/official transport data.
+
+
+## Current Commissioner Office cross-check — 2026-12-08
+
+A fresh review of the Commissioner's live administrative-structure and Area & Maps pages reconfirms the seven districts and provides a useful subdivision-level test inventory:
+
+- Karachi West: Mango Pir, Mominabad, Orangi.
+- Keamari: Baldia, Harbor, Maripur, SITE.
+
+The Area & Maps page states seven districts and 31 subdivisions. The separate Administration Structure page independently lists the seven district names and current Deputy Commissioner offices. The Commissioner's Census page also separates Karachi West and Keamari in its district tables.
+
+Official references:
+- https://commissionerkarachi.gos.pk/area-maps
+- https://commissionerkarachi.gos.pk/index.php/administration-structure
+- https://commissionerkarachi.gos.pk/census
+
+### What this establishes — and what it does not
+
+This strengthens confidence in the current published administrative inventory and confirms that West and Keamari must be treated as distinct districts. It does **not** reveal the exact boundary line between them or supply downloadable polygons. The OSM snapshot's familiar display labels (for example, "Orangi District" for its West relation) must not be confused with the Commissioner's official subdivision names.
+
+### Boundary QA priorities refined
+
+1. Check that the OSM West polygon and Keamari polygon are mutually consistent at their shared boundary; inspect gaps, overlaps and coastal/peripheral geometry.
+2. Test the official subdivision inventory against any future subdivision polygons or locality assignments. The OSM district relation alone cannot validate the internal subdivision boundaries.
+3. Treat the Commissioner's page as an authoritative naming/administrative-structure reference, not as geometric evidence.
+4. Obtain the effective date, notification reference and GIS geometry from an issuing authority before canonical approval.
+
+**Updated finding:** the seven-district administrative structure is reconfirmed by the current Commissioner Office pages. The West–Keamari geometry remains unresolved. No candidate polygon has been promoted to canonical status, and no production GIS data has been acquired in this check.

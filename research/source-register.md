@@ -228,3 +228,14 @@ Sources:
 - Geofabrik Pakistan OSM extract: https://download.geofabrik.de/asia/pakistan/ — daily PBF (~151 MB at inspection), free Shapefile and GeoPackage extracts (~358/361 MB). ODbL 1.0. Current practical candidate for road/building/waterway/POI extraction, but not yet downloaded or imported; maintain OSM-derived database separately and resolve Produced Work/database share-alike obligations before production.
 - HOT Export Tool: https://export.hotosm.org/ — can create area-specific extracts from OSM in formats including Shapefile, KML, SQLite and MBTiles; useful to avoid downloading full Pakistan extract. Output inherits OSM data licensing obligations.
 - World Bank Pakistan Road Improvement Dataset (2000–2020): https://datacatalog.worldbank.org/search/dataset/0067214/pakistan-road-improvement-dataset-2000-2020 — public CC BY 4.0; major roads only, historical, GeoJSON WGS84; not a complete urban street map.
+
+
+## Karachi-specific OSM district snapshot (inspected 2026-12-08)
+- Public seven-feature GeoJSON snapshot: https://github.com/huzaifaasim017/understandkarachi/blob/main/public/data/karachi-districts.geojson
+- Provenance/readme: https://github.com/huzaifaasim017/understandkarachi/blob/main/public/data/README.md
+- Source: OpenStreetMap contributors; ODbL 1.0; snapshot date 2026-08-13.
+- Contains seven Polygon features and documented source relation IDs: West 16347667, Central 16349281, East 16350242, Korangi 16350632, South 16350836, Keamari 16351022, Malir 16351916.
+- Inspected structure: seven closed exterior rings, one ring per district; WGS84 longitude/latitude GeoJSON; 1,573 coordinate positions across all rings (including closing coordinates).
+- Author explicitly warns the polygons are for administrative orientation only and may include broad maritime/peripheral extents. Candidate for comparison/visual QA only; not official cadastral/legal boundary and not canonical.
+- OSM project page warns that roads are missing in Karachi outskirts; completeness must be checked locally.
+- The same project's karachi-network.geojson is a hand-simplified schematic, not a routable road extract; do not use as street geometry.

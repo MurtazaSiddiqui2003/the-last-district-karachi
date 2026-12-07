@@ -115,3 +115,24 @@ Sources:
 - PBS data request route: https://www.pbs.gov.pk/data-information-request-form/
 - Board of Revenue GIS lead: https://bor.sindh.gov.pk/geodatabase
 - OCHA/WFP catalog: https://ckan.rimes.int/dataset/pakistan-subnational-administrative-boundaries
+
+
+## Karachi hydrography and coastal source review — 2026-12-07
+
+A dedicated assessment now records the named river/nullah inventory, coastal feature classes, SCDA GIS lead, and candidate OSM workflow:
+
+[Karachi Hydrography, Coastline & Drainage — Source Assessment v0.1](hydrography-coastline-assessment.md)
+
+New reference findings:
+- The 2025 Karachi Climate Action Plan annexure includes an “Open Water Bodies and Drainage Channels” map and labels Orangi Nullah, Gujjar Nullah, Chakhoor Nullah, Lyari River, Malir River, Karachi Zoo Nullah, City Railway Station Nullah, Soldier Bazar Nullah, Nehra-e-Khayyam and Korangi Nullah 1 & 2.
+- The K-IV Augmentation ESIA reports 58 storm-water drains and more than 600 smaller drains feeding Karachi's nullah/rivers. Treat this as a report estimate, not a verified GIS count.
+- PDMA Sindh's 2022 contingency plan describes Malir and Lyari as seasonal rivers and highlights their role in Karachi's drainage/flood context.
+- SCDA's indexed GIS page describes a GIS lab, base-map work, road-network mapping, physical features, mangroves and coastal creeks. The portal currently returns scheduled maintenance; no data files or reuse terms were verified.
+- Geofabrik's Pakistan OSM extract remains a candidate for mapped waterways/coastline/roads, subject to local completeness checks and ODbL compliance.
+
+Sources:
+- Karachi Climate Action Plan annexures: https://urbanunit.gov.pk/Download/publications/Files/24/2025/Annexures_KCAP_LAUNCH.pdf
+- K-IV Augmentation ESIA: https://kwssip.pk/wp-content/uploads/2024/07/ESIA-K-IV-Augmentation-April24.pdf
+- PDMA Sindh Provincial Monsoon Contingency Plan 2022: https://pdma.gos.pk/Documents/Contingency_Plans/Contingency%20Plan%202022.pdf
+- SCDA GIS: https://scda.sindh.gov.pk/gis
+- Geofabrik Pakistan: https://download.geofabrik.de/asia/pakistan/

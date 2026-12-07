@@ -73,3 +73,25 @@ Once access and terms are confirmed:
 - WFP / AmeriGEOSS Pakistan streets and pathways catalog: https://data.amerigeoss.org/dataset/pakistan-streets-and-pathways
 - WFP GeoNode documentation referenced by both catalogs: https://geonode.wfp.org/documents/6823/download
 - OpenStreetMap copyright and ODbL: https://www.openstreetmap.org/copyright
+
+
+## Additional WFP ArcGIS road-service lead — inspected 2026-12-08
+
+A second WFP-hosted service was discovered in the WFP Geospatial Atlas:
+
+- Service: https://atlas.geospatial.wfp.org/server/rest/services/Hosted/glc_PAK_trs_roads_major_b_service/FeatureServer
+- Layer: `glc_PAK_trs_roads_major_b` (layer 0)
+- Geometry: polyline; service/layer spatial reference WKID 102100 (Web Mercator / EPSG:3857).
+- The layer schema includes OSM identifiers and road names, road class, one-way, surface, bridge/tunnel, lane count, road width, speed limits, and several operational/access attributes.
+- It also exposes fields for data sensitivity (`datasens`), data-sharing policy (`datasharepolid`), information reliability, current physical status, vehicle passability and restrictions. This makes it inappropriate to treat as an ordinary public road basemap without explicit clearance.
+- The service's Copyright Text is blank. The service metadata does not itself establish a license or permission for commercial game use.
+
+**Handling decision:** do not query feature records, export geometry or use operational/access attributes at this stage. Request WFP confirmation of the layer's intended audience, applicable sharing policy, permitted public/commercial uses, and whether a generalized non-sensitive road geometry extract can be provided. If WFP approves a public extract, use only fields necessary for cartographic/game-road classification and exclude sensitive operational status, access restrictions, reliability and logistics attributes unless explicitly authorized.
+
+This is a potentially richer road-classification source than the two OSM catalog layers, but its sensitivity and sharing-policy fields mean it stays on hold pending written authorization.
+
+## Service access test — 2026-12-08
+
+- The WFP GeoNode documentation URL and WFS/WMS capabilities endpoints could not be retrieved in the current inspection environment. The catalog records do list WFS zipped Shapefile and KML resources, but no live Karachi-filtered export was completed.
+- The World Bank / ESA Karachi Feature Service REST metadata endpoint likewise could not be retrieved through the current web inspection route. The World Bank catalog still confirms that the 2017 network/node products and Feature Service exist and that the catalog license is CC BY 4.0; actual service schema and geometry remain uninspected.
+- No WFP or World Bank geometry has been downloaded, queried or committed. The next data operation must be a controlled Karachi-only export after service access and reuse terms are resolved.

@@ -239,3 +239,11 @@ Sources:
 - Author explicitly warns the polygons are for administrative orientation only and may include broad maritime/peripheral extents. Candidate for comparison/visual QA only; not official cadastral/legal boundary and not canonical.
 - OSM project page warns that roads are missing in Karachi outskirts; completeness must be checked locally.
 - The same project's karachi-network.geojson is a hand-simplified schematic, not a routable road extract; do not use as street geometry.
+
+
+## Karachi-area OSM extraction services and QA (checked 2026-12-08)
+- HOT Export Tool v3: https://export.hotosm.org/v3/ — current OSM data, custom polygon/area, selectable features, GeoPackage/GeoJSON/Shapefile/FlatGeobuf and other formats; OSM account required to create an export; ODbL 1.0.
+- BBBike custom extract: https://extract.bbbike.org/?lang=en — custom area, PBF/GeoJSON/GeoPackage/Shapefile and more; generated export link sent by email; ODbL 1.0.
+- BBBike city/region extracts: https://data.bbbike.org/osm/ — check for a ready-made Karachi city extract before custom export.
+- OSM Pakistan WikiProject: https://wiki.openstreetmap.org/wiki/WikiProject_Pakistan — explicitly reports many missing roads in Karachi and on its outskirts. OSM cannot be assumed complete, particularly in peripheral areas.
+- No Karachi OSM extract acquired yet. HOT requires account sign-in; BBBike custom extraction requires submitting a custom area and email. Do not invent or submit an email address. Candidate extraction formats: GeoPackage for GIS inspection, or PBF to preserve full OSM tags and object structure.

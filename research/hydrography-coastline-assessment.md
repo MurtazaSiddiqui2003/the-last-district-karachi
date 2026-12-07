@@ -136,3 +136,36 @@ Keep hydrography in separate feature classes rather than a single undifferentiat
 - [ ] Identify dated mangrove / wetland vector or raster sources
 - [ ] Validate named rivers/nullahs against multiple independent sources
 - [ ] Populate per-dataset manifest and checksums
+
+
+## Additional coastal dataset discovery — 2026-12-08
+
+### GeoDROP: Karachi shoreline change 1972–2020
+
+The GeoDROP Pakistan geospatial catalogue lists a Karachi-specific vector dataset titled **Karachi Shoreline Change 1972–2020**, attributed to Ahsanullah, Khan S.H., Ahmed R. and Luqman M. The catalogue describes it as a 50-year shoreline-change study using multi-temporal satellite remote sensing and GIS, documenting erosion and accretion along Karachi's coast.
+
+- Catalogue: https://geoscapeanalyticslab.github.io/GeoDROP/
+- Dataset DOI / Figshare landing URL: https://doi.org/10.6084/m9.figshare.17151238
+- Paper: https://doi.org/10.1080/19475705.2021.2009044
+- Catalogue identifies coverage as Karachi and temporal span as 1972–2020.
+
+**Use case:** a historical comparison layer to understand where the shoreline has shifted, not a current coastline to copy into the game. It can help identify places where a single coastline snapshot is misleading and where modern shoreline validation is especially important.
+
+**Unresolved:** the Figshare landing page could not be opened in the current research environment. File formats, geometry, coordinate reference system, exact observation dates, positional accuracy, and data license are not verified. Do not download, transform, reproduce or incorporate the data until the repository record and license are inspected.
+
+### Karachi Harbour bathymetry / topography lead
+
+GeoDROP also lists **Makran 1945 Tsunami — Bathymetric/Topographic DEM of Karachi Harbour**, described as a harbour bathymetry/topography dataset produced for tsunami research, with the catalogue identifying 2018 data.
+
+- Catalogue: https://geoscapeanalyticslab.github.io/GeoDROP/
+- USGS ScienceBase / DOI landing URL: https://doi.org/10.5066/P9NHQW8M
+
+This may be relevant to harbour/coastal terrain context, but it is not a general city DEM and must not be treated as a current land-surface model. Dataset files, spatial coverage, vertical datum, resolution, license, and restrictions remain unverified. In addition, retain the project's existing Pakistan remote-sensing regulatory hold until the applicable authority clarifies use of remote-sensing-derived data for a commercial game.
+
+### SCDA base-map vintage clarification
+
+SCDA's official GIS page states that its GIS section completed development of a base map in May 2011 and describes acquisition/processing of physical features and mangrove data, development of land-use/land-cover maps, a detailed road-network map and a creek map.
+
+Source: https://scda.sindh.gov.pk/gis
+
+This makes SCDA a particularly relevant potential custodian for coastal and physical-feature layers, but also means we must explicitly ask which layers have been updated since 2011. The email already sent to SCDA requests generalized coastal GIS data and commercial reuse terms. If SCDA replies, ask for per-layer vintage, source imagery date, CRS, scale/accuracy and whether any base-map component is still based on 2011 mapping.

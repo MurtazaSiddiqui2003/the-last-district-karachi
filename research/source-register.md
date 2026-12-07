@@ -191,3 +191,18 @@ Source: https://human-settlement.emergency.copernicus.eu/download.php?ds=builtH
 - Reopened the World Bank / ESA EO4SD-Urban Karachi LULC catalog. It lists separate 2005/2017 core-urban and peri-urban ZIP resources plus vector Feature Service resources. The catalog explicitly marks the dataset Public and CC BY 4.0. Actual archive contents, metadata sidecars, class schema, CRS and geometry remain uninspected; no import approved.
 - Rechecked Microsoft's official Global ML Building Footprints repository. It publishes a coverage GeoJSON and country/quadkey CSV index under CDLA Permissive 2.0. The latest visible 2026-11-12 release notes do not identify new Pakistan coverage; the latest explicitly named Pakistan contribution remains 2023-10-02. The coverage and index endpoints could not be opened in the current inspection environment, so Karachi/Orangi coverage remains unverified.
 - No files were downloaded or processed. Detailed access-check notes: [built-environment assessment](built-environment-assessment.md).
+
+
+### Government planning GIS and land-use access leads — 2026-12-07
+
+- Sindh Master Plan Authority's current portal lists Proposed Land Use Plan 2020 and historical Karachi land-use maps, but explicitly restricts its master-plan maps to research/study; further publication, distribution or other use requires prior permission. A Directorate of Press Information release dated 29 July 2026 reports inauguration of advanced GIS technology at SMPA. This is a lead to request a separately licensed generalized GIS export, not evidence that downloadable commercial-use data is available.
+- CLICK / Local Government Department describes a Karachi-wide door-to-door GIS/MIS property survey across 25 TMCs, including residential, commercial and industrial property. Property-level ownership, tax, lease, CNIC-linked or household data are excluded from our project. If approached, request only generalized, non-identifying land-use/open-space layers and explicit commercial reuse terms.
+- RSU Sindh publishes a school GIS portal with Karachi district selectors. It may later support education-facility POI validation, but data currency, coordinate precision, download access and reuse terms remain unknown.
+- Sindh P&D's development GIS remains explicitly incomplete and uses OCHA boundaries with Keamari split from OSM.
+
+Sources:
+- SMPA: https://smpa.gos.pk/ and https://smpa.gos.pk/land-use-plans-map/
+- SMPA GIS inauguration release: https://smpa.gos.pk/sindh-minister-nasir-hussain-shah-inaugurates-advanced-gis-technology-at-sindh-master-plan-authority/
+- CLICK Karachi Property Survey: https://www.click.gos.pk/public/kps
+- RSU Sindh GIS: https://rsusindh.gov.pk/programs/onlineGIS.php
+- Sindh P&D GIS: https://pnd.gos.pk/gis-map

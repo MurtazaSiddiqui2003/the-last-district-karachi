@@ -261,3 +261,29 @@ The portal exposes district-level GIS selections and appears to provide school-s
 ### Current official-source landscape
 
 The P&D Board's development map still states it is incomplete and uses OCHA boundaries with Keamari split from OSM. SMPA's new GIS system is promising but its published plan maps remain restricted. CLICK's property survey is not a suitable source for personal or parcel-level data. These are not substitutes for a properly licensed, current generalized land-use dataset.
+
+
+## 15. Official data-access route and privacy boundaries — 2026-12-07
+
+### SMPA contact route
+
+SMPA's official contact page publishes contact@smpa.gos.pk, 021-99231159 / +92-315-3745326, and its head-office address at 9th Floor, Civic Centre, University Road, Block 14, Gulshan-e-Iqbal, Karachi. The site states office hours of 9:00am–5:00pm.
+
+A project-specific request draft has been prepared at [SMPA GIS Data Access Request Draft](smpa-gis-data-request-draft.md). It asks for generalized, non-personal planning layers and written permission expressly covering adaptation and incorporation into an internationally distributed commercial video game. It has **not** been sent.
+
+### CLICK project data boundary
+
+CLICK's official Karachi Property Survey page says its GIS/MIS survey covers residential, commercial and industrial properties across all 25 TMCs and includes property use, boundaries, ownership and building condition/location. Its privacy statement says collected data is kept secure and used for urban planning, public welfare and management. This is not an open-data license and does not establish permission for third-party commercial reuse.
+
+Our project must not request or ingest owner names, household records, CNIC-linked records, individual property tax details, private parcel ownership, or private addresses. Any approach to CLICK should be limited to generalized, non-identifying city-level land-use/open-space data and explicit written reuse terms.
+
+### SCDA coastal GIS lead
+
+The Sindh Coastal Development Authority's official GIS page describes a GIS lab, geodatabase, base-map work, physical features, mangroves, land-use/land-cover analysis, road network and creek mapping. It publishes info-scda@sindh.gov.pk and 021-35681318. The described jurisdiction is coastal development territory, so any Karachi relevance and dataset coverage must be confirmed rather than assumed.
+
+**Decision:** SMPA is the primary planning-data contact; SCDA is a secondary coastal/hydrography contact. No request has been sent and no data has been received.
+
+Sources:
+- SMPA contact: https://smpa.gos.pk/contact-us/
+- CLICK property survey and privacy statement: https://www.click.gos.pk/public/kps
+- SCDA GIS: https://scda.sindh.gov.pk/gis

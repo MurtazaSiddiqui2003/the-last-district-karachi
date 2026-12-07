@@ -206,3 +206,15 @@ Sources:
 - CLICK Karachi Property Survey: https://www.click.gos.pk/public/kps
 - RSU Sindh GIS: https://rsusindh.gov.pk/programs/onlineGIS.php
 - Sindh P&D GIS: https://pnd.gos.pk/gis-map
+
+
+### Official GIS data-access contacts — 2026-12-07
+
+- **Sindh Master Plan Authority (primary planning contact):** official contact page lists contact@smpa.gos.pk, 021-99231159 / +92-315-3745326, 9th Floor, Civic Centre, University Road, Block 14, Gulshan-e-Iqbal, Karachi; office hours 9:00am–5:00pm. A draft request for generalized, non-personal GIS layers and explicit commercial video-game reuse permission is recorded in [SMPA GIS Data Access Request Draft](smpa-gis-data-request-draft.md). Not sent.
+- **CLICK / Local Government Department:** official property-survey page confirms GIS/MIS coverage across Karachi's 25 TMCs, including property use, boundaries, ownership and building condition/location. The privacy statement says collected data is held for government urban-planning/public-welfare purposes. This is not a public reuse license. Exclude individual ownership, household, tax, CNIC-linked and private parcel data from our project; only request generalized non-identifying layers with written commercial permission.
+- **Sindh Coastal Development Authority (secondary coastal-data contact):** official GIS page describes a GIS lab/geodatabase, physical-feature and mangrove data, land-use/land-cover mapping, base-map work, road network and creek mapping. Published contact: info-scda@sindh.gov.pk, 021-35681318. Confirm Karachi coverage and reuse rights before requesting or using data.
+
+Sources:
+- SMPA contact: https://smpa.gos.pk/contact-us/
+- CLICK property survey: https://www.click.gos.pk/public/kps
+- SCDA GIS: https://scda.sindh.gov.pk/gis

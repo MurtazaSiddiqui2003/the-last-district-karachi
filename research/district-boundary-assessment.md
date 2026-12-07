@@ -106,3 +106,54 @@ Board of Revenue GIS lead: https://bor.sindh.gov.pk/geodatabase
 - [ ] Canonical district layer approved
 
 **Checkpoint A remains open.** No production district geometry has been downloaded, traced, transformed, or committed as part of this assessment.
+
+
+## PBS primary-source follow-up — 2026-12-07
+
+A closer inspection of the live PBS Geography/GIS Section page materially improves the acquisition plan.
+
+### What PBS explicitly confirms
+
+The PBS page states that:
+- PBS maintains GIS labs, including one in Karachi.
+- Administrative boundaries change during intercensal periods; PBS updates the administrative-unit list before census operations and freezes the boundaries for the census period.
+- PBS procured Mauza/urban-area maps from relevant Boards of Revenue and Local Government departments, updated them with those departments, and digitized rural/urban block boundaries for the 2023 digital census.
+- PBS prepared administrative/census boundary layers at national, provincial, divisional, district, tehsil, QH/STC, PC/TC, Mauza, urban-area and block levels.
+- The page links the 2023 administrative-unit table, district list, delimitation plan and census-area counts.
+
+Source: https://www.pbs.gov.pk/gis/
+
+### Dated district inventory cross-check
+
+PBS's "List of Administrative Districts by Division & Province" is explicitly dated **01-03-2023** and lists the following Karachi districts:
+- Karachi East
+- Karachi West
+- Karachi South
+- Karachi Central
+- Malir
+- Korangi
+- Keamari (marked as created after the 2017 census)
+
+Source: https://www.pbs.gov.pk/wp-content/uploads/2020/07/List-of-Administrative-Districts-2023.pdf
+
+This independently confirms the seven-district inventory for the stated 2023 reference date. It does not prove that the exact polygons remain unchanged in 2026; the effective date and current notifications still need confirmation.
+
+### Data-request route and privacy boundary
+
+PBS provides a Data Information Request Form. Its visible fields include full name, email, company/location, contact number, and CNIC. No request has been submitted. We will not enter personal information or submit a request on the user's behalf without explicit instruction.
+
+Request page: https://www.pbs.gov.pk/data-information-request-form/
+
+A prepared request draft is stored separately at [PBS GIS Data Request Draft](pbs-gis-data-request-draft.md). It asks for the latest district/subdivision vector boundaries and metadata, including effective date, CRS, licensing, and redistribution terms.
+
+### Board of Revenue access status
+
+The Board of Revenue GIS/geodatabase page describes a Karachi survey of 93 Dehs and high-resolution GIS mapping. On this review, the government portal returned a scheduled-maintenance page, so the dataset itself, access route, current coverage, and reuse terms could not be verified.
+
+Reference: https://bor.sindh.gov.pk/geodatabase
+
+Treat this as a primary-source lead, not as a dataset already obtained.
+
+### Updated acquisition decision
+
+PBS is now the first formal vector-data enquiry because its GIS Section explicitly confirms that it maintains the required administrative boundary layer types and operates a GIS lab in Karachi. Board of Revenue remains the parallel primary cadastral/deh data lead. OCHA and ArcGIS remain independent comparison sources pending metadata and license confirmation.

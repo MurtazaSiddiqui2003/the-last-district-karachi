@@ -259,3 +259,39 @@ This strengthens confidence in the current published administrative inventory an
 4. Obtain the effective date, notification reference and GIS geometry from an issuing authority before canonical approval.
 
 **Updated finding:** the seven-district administrative structure is reconfirmed by the current Commissioner Office pages. The West–Keamari geometry remains unresolved. No candidate polygon has been promoted to canonical status, and no production GIS data has been acquired in this check.
+
+
+## ArcGIS-hosted Karachi district layer — 2026-12-08
+
+A second Karachi-specific polygon candidate was found in an ArcGIS FeatureServer:
+
+- Service: https://services3.arcgis.com/iuNbZYJOrAYBrPyC/ArcGIS/rest/services/Karachi_Map_WFL1/FeatureServer
+- Layer: `Karachi_districts` (layer 2)
+- Layer directory: https://services3.arcgis.com/iuNbZYJOrAYBrPyC/ArcGIS/rest/services/Karachi_Map_WFL1/FeatureServer/layers
+
+### What the service metadata establishes
+
+- Geometry type: polygon.
+- Seven district categories are configured: Central, East, Kaemari, Korangi, Malir, South, West.
+- Attributes include `District`, `Town`, `Shape__Area`, and `Shape__Length`.
+- Spatial reference reported by the service: WKID 102100 / Web Mercator (3857).
+- Layer data/schema last-edit timestamp reported: 2025-05-02 23:49:46 (service time; timezone not established).
+- The layer metadata has blank Description and Copyright Text fields. No clear source citation, issuing authority, effective boundary date, positional accuracy statement, or reuse license was exposed in the inspected layer metadata.
+
+### Assessment and handling
+
+This is a useful independent **comparison lead**, not an approved boundary source. Its seven district labels match the expected district count, but matching labels do not prove boundary accuracy or legal status. The spelling `Kaemari` is retained as the service's attribute value; canonical project naming continues to follow the Commissioner Office reference, `Keamari`.
+
+The containing service also exposes unrelated household-level point/statistical layers. Those layers were not queried or extracted; they are outside this project's geographic requirements. Do not access, copy, or incorporate household-level records or coordinates.
+
+**Decision:** quarantine the district polygon layer as an unverified comparison candidate. Before any geometry export, seek the ArcGIS item owner/publisher, original source and date, license/permission, and confirmation that the layer is intended for public reuse. If those cannot be established, do not use it in the commercial game, even as a derived source.
+
+### Next validation steps
+
+1. Identify the service owner and original source from ArcGIS item metadata.
+2. Confirm whether the seven polygons are district-level boundaries or generalized teaching/project geometry.
+3. Obtain an explicit reuse basis; blank copyright metadata is not a license.
+4. Only then export the district layer and compare it with the OSM 2026-08-13 snapshot and official Commissioner/PBS inventories.
+5. Validate topology, district areas, shared edges and the West–Keamari seam independently.
+
+Source inspection: https://services3.arcgis.com/iuNbZYJOrAYBrPyC/ArcGIS/rest/services/Karachi_Map_WFL1/FeatureServer/layers

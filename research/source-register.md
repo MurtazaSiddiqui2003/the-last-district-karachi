@@ -247,3 +247,15 @@ Sources:
 - BBBike city/region extracts: https://data.bbbike.org/osm/ — check for a ready-made Karachi city extract before custom export.
 - OSM Pakistan WikiProject: https://wiki.openstreetmap.org/wiki/WikiProject_Pakistan — explicitly reports many missing roads in Karachi and on its outskirts. OSM cannot be assumed complete, particularly in peripheral areas.
 - No Karachi OSM extract acquired yet. HOT requires account sign-in; BBBike custom extraction requires submitting a custom area and email. Do not invent or submit an email address. Candidate extraction formats: GeoPackage for GIS inspection, or PBF to preserve full OSM tags and object structure.
+
+
+### Commissioner Office live administrative cross-check — 2026-12-08
+
+The current Commissioner Office pages reconfirm the seven-district structure and identify the West subdivisions as Mango Pir, Mominabad and Orangi, and Keamari subdivisions as Baldia, Harbor, Maripur and SITE. This is a strong administrative naming/structure reference, but it does not provide the exact shared West–Keamari boundary geometry or a downloadable vector layer. Keep it as the reference inventory; do not treat it as polygon data.
+
+Sources:
+- https://commissionerkarachi.gos.pk/area-maps
+- https://commissionerkarachi.gos.pk/index.php/administration-structure
+- https://commissionerkarachi.gos.pk/census
+
+The Karachi-specific OSM seven-district snapshot remains comparison-only. Its relation labels are not a substitute for official subdivision names, and the West–Keamari geometry still requires direct spatial QA and official confirmation.

@@ -136,3 +136,17 @@ Sources:
 - PDMA Sindh Provincial Monsoon Contingency Plan 2022: https://pdma.gos.pk/Documents/Contingency_Plans/Contingency%20Plan%202022.pdf
 - SCDA GIS: https://scda.sindh.gov.pk/gis
 - Geofabrik Pakistan: https://download.geofabrik.de/asia/pakistan/
+
+
+## Karachi roads and transport network review — 2026-12-07
+
+A focused assessment has been added at [Karachi Roads, Transport Network & Urban Mobility — Source Assessment v0.1](roads-transport-assessment.md).
+
+Important additions:
+- The World Bank / ESA EO4SD-Urban Karachi Transport Network is a 2017 city-scale network with a public Feature Service and downloadable network/node ZIPs. The World Bank catalog explicitly lists CC BY 4.0. Its source description says OSM data was updated by interpretation of very-high-resolution satellite imagery. This is a promising commercial-use candidate, but its schema, accuracy and upstream notices still need inspection.
+- Koh-e-Atlas Karachi documents 55+ shapefiles, including roads, pedestrian bridges, waterways and field-mapped bus routes. Its stated CC BY-NC 4.0 license does not authorize commercial game integration. Research/methodology reference only unless separate permission is granted.
+- Karachi Master Plan 2020 includes functional road classes (expressway, principal/minor arterial, collector, railway, other road). SMPA's current website restricts its master-plan maps to research/study unless prior permission is obtained; no tracing/reproduction for the game.
+- Greater Karachi Regional Plan 2047 planning material identifies distinct GIS needs: road hierarchy, road jurisdiction, road network, problematic junctions, pedestrian bridges/underpasses, transit and freight. No shareable GIS package or reuse license was verified.
+- Government Yellow Line BRT project provides an official route description and named corridor segments, useful as contextual validation rather than source geometry.
+
+No road network has yet been downloaded, imported or approved for production.

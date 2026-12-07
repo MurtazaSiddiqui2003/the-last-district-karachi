@@ -1,0 +1,170 @@
+# Karachi Built Environment & Urban Morphology — Source Assessment v0.1
+
+**Review date:** 2026-12-07  
+**Map milestone:** Master Geographic Map v0.1 — Karachi  
+**Status:** Research assessment only; no geometry imported or approved for production.
+
+## 1. Purpose
+
+The built environment layer must help us represent Karachi as a lived-in city rather than a generic collection of buildings. It should eventually distinguish:
+
+- dense low-rise residential fabric and incremental/informal growth patterns;
+- planned residential blocks, apartment corridors and mixed-use streets;
+- commercial streets, markets and town centres;
+- industrial estates, port-related and logistics areas;
+- parks, grounds, cemeteries, institutional campuses and other open spaces;
+- large transport, utility and civic footprints;
+- building footprint, approximate height/storey range and block density where evidence supports it.
+
+These categories are for geographic and visual analysis. They are not a licence to stereotype real neighbourhoods or label real residents, households or properties.
+
+## 2. Strongest candidate: World Bank / ESA EO4SD-Urban Karachi Land Use / Land Cover
+
+**Catalog:** https://datacatalog.worldbank.org/search/dataset/0041102/karachi-pakistan-land-use-land-cover-esa-eo4sd-urban
+
+The World Bank catalog describes a spatial land-use/land-cover product for Karachi for **2005 and 2017**. It provides Level-3 classification in core urban areas covered by very-high-resolution imagery and Level-1 classification in peri-urban areas covered by lower-resolution imagery. The catalog marks it Public and explicitly lists **CC BY 4.0**. It offers downloadable ZIP resources and a vector Feature Service.
+
+Why it matters:
+- city-scale land-use context rather than only road geometry;
+- two historical epochs allow broad urban expansion/change comparison;
+- the core/peri-urban difference is explicit and should be preserved in any analysis;
+- CC BY 4.0 is generally compatible with commercial use subject to attribution and other license terms.
+
+Cautions before import:
+- 2017 is historical, not a current land-use inventory;
+- inspect the class schema, source imagery dates, positional accuracy, CRS, feature geometry and metadata;
+- verify whether core and peri-urban layers have different class definitions and scale;
+- do not assume the Feature Service or ZIPs are complete until opened and checked;
+- preserve the original files and license notice, and document every transformation.
+
+**Initial decision:** highest-priority candidate for broad urban morphology and land-use context, pending metadata and geometry inspection.
+
+## 3. Building footprints: Microsoft Global ML Building Footprints
+
+**Project and license:** https://github.com/microsoft/GlobalMLBuildingFootprints  
+**License:** CDLA Permissive 2.0, as stated by the project.
+
+Microsoft describes a global collection of machine-detected building footprint polygons. Its published history records a Pakistan update of approximately **14 million footprints in October 2023**. The dataset's underlying imagery spans multiple dates and providers; the global project describes imagery from 2014–2024, but that does not mean every Karachi building is from 2024. Some footprints include height estimates; height coverage is incomplete and must not be inferred where values are absent.
+
+Why it matters:
+- potentially useful as a first-pass building footprint layer;
+- the stated CDLA Permissive 2.0 license is a promising commercial-use route;
+- can support block density, building-size distributions and preliminary massing.
+
+Critical checks:
+1. Verify that the current Pakistan partition actually covers Karachi and the Orangi Town study area.
+2. Identify the exact tile/partition, release date, source vintage and checksum used.
+3. Inspect footprint completeness and false positives in representative dense, planned, industrial and peri-urban areas.
+4. Check positional alignment against permitted reference data.
+5. Treat missing height as unknown, not one storey or zero height.
+6. Keep the original dataset separate from corrected/game-ready geometry.
+
+Published project evaluation reports regional metrics, not a Karachi-specific accuracy guarantee. Do not present global or South Asia averages as local validation.
+
+**Initial decision:** high-priority footprint candidate, but do not assume coverage or completeness until a Karachi sample is checked.
+
+## 4. Broad built-up form and height: European Commission GHSL
+
+**Portal:** https://human-settlement.emergency.copernicus.eu/datasets.php  
+**Download wizard:** https://human-settlement.emergency.copernicus.eu/downloadWizard.php  
+**Reuse statement:** GHSL data are open and free to reuse with proper acknowledgment; product-specific technical specifications and citation instructions must be retained.
+
+Relevant products include:
+- GHS-BUILT-S: built-up surface over time, including non-residential component;
+- GHS-BUILT-V: built-up volume;
+- GHS-BUILT-H: building-height estimates;
+- GHS-SMOD: settlement classification;
+- GHS-BUILT-C: morphological and functional characteristics;
+- GHS-OBAT: building attributes at footprint level, including age/function/morphological information for its stated epoch.
+
+The direct download interface lists GHS-BUILT-H R2023A at **100 m** for the 2018 epoch. That is useful for broad height/massing patterns, not individual building heights. Other GHSL products have different resolutions, epochs and coordinate systems; check the selected product's specification rather than generalizing one resolution to the whole family.
+
+**Initial decision:** strong regional/contextual layer for urban growth, built-up intensity and broad height patterns. Not a replacement for local building footprints or building-by-building height evidence.
+
+## 5. Informal-settlement mapping: World Bank / ESA EO4SD-Urban
+
+**Catalog:** https://datacatalog.worldbank.org/search/dataset/0039832/karachi-pakistan-informal-settlements-esa-eo4sd-urban
+
+The catalog describes probable informal-settlement locations for 2005, 2010 and 2017, with 2017 areas interpreted from very-high-resolution imagery. The catalog lists the dataset as Public and CC BY 4.0.
+
+Use restrictions for our project:
+- treat this as a dated research classification, not a current or legally authoritative settlement register;
+- do not use it to label individual people, households or buildings;
+- do not turn a planning category into a crime, poverty or danger mechanic;
+- do not use the word “slum” as a blanket in-game identity for a real community;
+- use only, if appropriate, to understand broad historical settlement morphology and infrastructure patterns, with contextual review.
+
+**Initial decision:** contextual research only; not a direct game-world label or gameplay layer.
+
+## 6. Research-only reference: Koh-e-Atlas Karachi
+
+**Project:** https://darlab-pakistan.github.io/koh-e-atlas/  
+**DOI:** https://doi.org/10.5281/zenodo.13910955  
+**Stated license:** CC BY-NC 4.0.
+
+The project documents 55+ shapefiles and Karachi-focused work including selected neighbourhood building/green-cover data, Surjani Town built-up mapping for 2004/2014/2024, roads, pedestrian bridges, waterways and field-mapped bus routes.
+
+The NonCommercial condition means this material is **not approved for integration into a commercial game** without separate permission from the rights holder. It can inform research questions and help us understand what local studies have measured, but do not copy, trace or merge its geometries into production assets.
+
+## 7. OpenStreetMap buildings and land-use tags
+
+**Pakistan extract:** https://download.geofabrik.de/asia/pakistan/  
+**Copyright and license:** https://www.openstreetmap.org/copyright
+
+OSM can provide volunteered building footprints, land-use polygons, amenities, parks, schools, markets, industrial areas and other tagged places. Coverage and tagging quality vary significantly by neighbourhood and feature type.
+
+ODbL obligations require a deliberate compliance plan. Keep OSM-derived data segregated, preserve extract date and attribution, and obtain legal review of whether any processed/merged database distributed with the game triggers share-alike requirements. Do not assume that simply rendering the data in a game removes database obligations.
+
+**Initial decision:** useful supplementary candidate after the ODbL workflow is agreed; never treat missing OSM buildings as proof that a place is empty.
+
+## 8. Imagery and local verification hold
+
+Satellite imagery and derived datasets require careful source, license and regulatory review. Earlier project research identified a Pakistan regulatory question concerning remote-sensing imagery/data. That question remains unresolved.
+
+Therefore:
+- do not scrape consumer map tiles or trace from screenshots;
+- do not download/process new satellite imagery for Karachi until the local regulatory question and source terms are clarified;
+- use the documented open datasets above only within their own published licenses and any applicable local requirements;
+- use field observations, authorized government data and properly licensed reference materials where available.
+
+## 9. Proposed layer architecture
+
+Keep the following as separate layers rather than collapsing them into a single “urban” polygon:
+
+| Layer | Purpose | Candidate evidence |
+|---|---|---|
+| Land-use / land-cover classes | Residential, commercial, industrial, open space, water, etc. | EO4SD-Urban 2005/2017; approved official planning data |
+| Building footprints | Individual building plan geometry | Microsoft ML footprints; OSM under ODbL |
+| Built-up intensity | Density and expansion at grid scale | GHSL built-up surface / volume |
+| Broad height / massing | Area-level vertical character | GHSL height; verified footprint height attributes |
+| Parks and open spaces | Grounds, parks, fields, green/open areas | EO4SD-Urban, OSM, authorized municipal data |
+| Civic / institutional anchors | Schools, hospitals, government, religious/cultural institutions | Verified POIs from permitted sources |
+| Industrial / port / logistics | Large employment and freight zones | EO4SD-Urban and authorized planning data |
+| Morphology interpretation | Human-reviewed typology for game art direction | Derived from validated sources and documented field research |
+| Confidence / uncertainty | Coverage gaps, stale data, conflicting classes | Explicit QA layer |
+
+## 10. Validation plan
+
+Before accepting any source into the canonical map:
+
+1. Record publisher, URL, release date, retrieval date, license, attribution and source-vintage caveats.
+2. Preserve a read-only raw copy and checksum.
+3. Inspect metadata, CRS, geometry type, schema, class definitions and spatial extent.
+4. Confirm Karachi and the target neighbourhood are actually covered.
+5. Sample contrasting urban forms: Orangi Town, planned residential blocks, dense commercial corridors, industrial areas, coastal/creek edges and peri-urban expansion zones.
+6. Compare independent sources without assuming one is ground truth.
+7. Record omissions, positional uncertainty, classification confidence and known temporal mismatch.
+8. Keep source geometry, corrected research geometry and game-world art direction as separate datasets.
+
+No individual building, household, landowner or resident should be inferred from generalized city datasets.
+
+## 11. Current decision and next actions
+
+**Priority order:**
+1. Inspect World Bank / ESA EO4SD-Urban LULC metadata and sample geometry.
+2. Verify Microsoft Pakistan building-footprint coverage and test a Karachi/Orangi sample.
+3. Select relevant GHSL layers and record product-specific resolution/epoch.
+4. Review OSM building/land-use coverage and complete the ODbL compliance decision.
+5. Seek current authorized municipal/planning land-use and open-space GIS, with written commercial reuse terms.
+
+**Not yet done:** no dataset has been downloaded, clipped, imported, traced, merged or committed. This document records research and candidate evaluation only.

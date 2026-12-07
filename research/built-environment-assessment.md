@@ -216,3 +216,48 @@ Current index: https://bfppub.blob.core.windows.net/$web/2026-11-12/dataset-link
 ### Acquisition status
 
 No dataset was downloaded, clipped, transformed, imported or committed in this access check. The next step is a controlled metadata/sample inspection, preserving the original archive, license text, release identifier and checksum before any processing.
+
+
+## 14. Government planning GIS and land-use permissions — 2026-12-07
+
+### Sindh Master Plan Authority (SMPA)
+
+Official portal: https://smpa.gos.pk/
+Land-use plans page: https://smpa.gos.pk/land-use-plans-map/
+
+The current SMPA site lists the Proposed Land Use Plan 2020 and historical Karachi land-use plans (2000, 1987, 1974 and 1980–1985). Its explicit notice says the master plans and land-use maps are the sole property of the Master Plan Department and may be used only for research and study; further printing, publishing, distribution or other use requires prior departmental permission.
+
+A Directorate of Press Information release dated 29 July 2026 reports that SMPA inaugurated advanced GIS technology. This is a new access lead, not proof that public downloadable GIS layers or commercial reuse rights exist. It is worth asking SMPA whether generalized, non-personal land-use polygons or a licensed export can be provided for a commercial game, with written terms.
+
+**Decision:** historical maps may inform research only under the stated restriction. No tracing, digitizing or in-game reproduction. Seek a separately licensed generalized dataset or written permission before any use.
+
+Sources:
+- https://smpa.gos.pk/
+- https://smpa.gos.pk/land-use-plans-map/
+- https://smpa.gos.pk/sindh-minister-nasir-hussain-shah-inaugurates-advanced-gis-technology-at-sindh-master-plan-authority/
+
+### CLICK / Karachi Property Survey
+
+Official project page: https://www.click.gos.pk/public/kps
+
+The Local Government Department's CLICK project describes a door-to-door GIS/MIS survey across Karachi's 25 Town Municipal Corporations, covering residential, commercial and industrial properties. A related project tender describes city-scale mapping of open plots, ownership, lease/status, land use and site evidence for government administration.
+
+This suggests a potentially current urban-data programme, but the detailed ownership/property survey is sensitive and not needed for our game map. Do not request or use personal, parcel-owner, CNIC-linked, tax, lease or property-register records. If contacting the project, request only generalized, non-identifying land-use categories, public-space layers, generalized built-up areas, metadata and explicit commercial reuse permission.
+
+**Decision:** contact lead only for generalized non-personal layers; no property-level data acquisition.
+
+Sources:
+- https://www.click.gos.pk/public/kps
+- https://click.gos.pk/public/files/tender/1760086697.pdf
+
+### RSU Sindh school GIS
+
+Official portal: https://rsusindh.gov.pk/programs/onlineGIS.php
+
+The portal exposes district-level GIS selections and appears to provide school-sector geographic mapping. It may later help validate public education-facility points, but current data downloadability, coordinate precision, update date and reuse terms have not been established.
+
+**Decision:** future POI validation lead only; no extraction or production use until terms and metadata are checked.
+
+### Current official-source landscape
+
+The P&D Board's development map still states it is incomplete and uses OCHA boundaries with Keamari split from OSM. SMPA's new GIS system is promising but its published plan maps remain restricted. CLICK's property survey is not a suitable source for personal or parcel-level data. These are not substitutes for a properly licensed, current generalized land-use dataset.

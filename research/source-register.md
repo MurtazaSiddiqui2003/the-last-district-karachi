@@ -150,3 +150,26 @@ Important additions:
 - Government Yellow Line BRT project provides an official route description and named corridor segments, useful as contextual validation rather than source geometry.
 
 No road network has yet been downloaded, imported or approved for production.
+
+
+## Karachi built environment and urban morphology review — 2026-12-07
+
+A dedicated source assessment has been added at [Karachi Built Environment & Urban Morphology — Source Assessment v0.1](built-environment-assessment.md).
+
+Important findings:
+- World Bank / ESA EO4SD-Urban provides Karachi land-use/land-cover products for 2005 and 2017, with Level-3 detail in core urban areas and Level-1 detail in peri-urban areas. The World Bank catalog marks it Public and CC BY 4.0. This is the strongest land-use candidate identified so far, subject to metadata/schema inspection.
+- Microsoft's Global ML Building Footprints project states a CDLA Permissive 2.0 license and records a Pakistan update of roughly 14 million footprints in October 2023. Karachi/Orangi coverage, source vintage and local completeness still need verification.
+- European Commission GHSL offers built-up surface, volume, height and settlement morphology products. The 2018 built-up height product is 100 m, suitable for broad area-level massing, not individual buildings.
+- World Bank / ESA EO4SD-Urban also publishes a dated probable informal-settlement dataset for 2005/2010/2017 under CC BY 4.0. Treat it only as historical research context; never as a current label for residents, a crime proxy or a gameplay identity.
+- Koh-e-Atlas Karachi contains valuable local research and selected neighbourhood datasets, but its stated CC BY-NC 4.0 license excludes commercial game integration without separate permission.
+- OSM remains a useful supplementary source for buildings, parks, land use and amenities, subject to ODbL compliance and neighbourhood-level completeness checks.
+
+No built-environment geometry has been downloaded, imported or approved for production. The assessment records source discovery and validation requirements only.
+
+Sources:
+- World Bank / ESA EO4SD-Urban LULC: https://datacatalog.worldbank.org/search/dataset/0041102/karachi-pakistan-land-use-land-cover-esa-eo4sd-urban
+- Microsoft Global ML Building Footprints: https://github.com/microsoft/GlobalMLBuildingFootprints
+- European Commission GHSL: https://human-settlement.emergency.copernicus.eu/datasets.php
+- World Bank / ESA EO4SD-Urban informal settlements: https://datacatalog.worldbank.org/search/dataset/0039832/karachi-pakistan-informal-settlements-esa-eo4sd-urban
+- Koh-e-Atlas Karachi: https://darlab-pakistan.github.io/koh-e-atlas/
+- OpenStreetMap copyright: https://www.openstreetmap.org/copyright

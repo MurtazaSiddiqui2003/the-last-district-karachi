@@ -184,3 +184,14 @@ A Deh/cadastral map is not interchangeable with a Karachi district boundary poly
 ### Board of Revenue request route
 
 A separate request draft is stored at [Board of Revenue GIS Data Request Draft](bor-gis-data-request-draft.md). It requests only generalized district/subdivision/Deh boundary data and metadata, and asks for explicit permission and attribution terms. It does not request ownership records, CNIC-linked records, parcel ownership, or private property information.
+
+
+## Follow-up: current official reference vs. downloadable boundary candidate (2026-12-08)
+
+The Commissioner Office Karachi's current Area & Maps page states Karachi Division comprises seven districts and 31 subdivisions and lists the subdivision inventory. This is the strongest official administrative-name/structure reference found in this pass, but the page does not publish a downloadable district polygon dataset. It is a reference for names and structure, not geometry.
+
+The Sindh Planning & Development Board GIS page explicitly says its map is incomplete and that its boundary source is OCHA, with Keamari split from OpenStreetMap. This confirms that the government-facing planning map itself relies on mixed external boundary sources and should not be treated as authoritative legal survey geometry.
+
+A third-party ArcGIS FeatureServer titled Pakistan Administrative District Boundary (Sindh) exposes polygon geometry, attributes DISTRICT and PROVINCE, spatial reference Web Mercator (3857), and a data edit date of 2024-09-09. It has no meaningful copyright text or source provenance in the layer metadata. It is a useful comparison candidate only; not approved as the canonical boundary and not yet downloaded or spatially validated. Its edit date is not proof that district boundaries were reviewed or corrected on that date.
+
+**Decision:** no canonical district geometry selected. Continue requesting generalized official GIS polygons from SMPA / relevant Sindh authorities and use the Commissioner Office inventory for administrative naming cross-checks. Compare any eventual candidate against the seven-district structure, current subdivision inventory, and Keamari split. Preserve historical boundary versions separately.

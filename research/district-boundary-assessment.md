@@ -157,3 +157,30 @@ Treat this as a primary-source lead, not as a dataset already obtained.
 ### Updated acquisition decision
 
 PBS is now the first formal vector-data enquiry because its GIS Section explicitly confirms that it maintains the required administrative boundary layer types and operates a GIS lab in Karachi. Board of Revenue remains the parallel primary cadastral/deh data lead. OCHA and ArcGIS remain independent comparison sources pending metadata and license confirmation.
+
+
+## Board of Revenue portal inspection — 2026-12-07
+
+The Board of Revenue's Sindh Zameen portal is live and exposes a Maps section with separate routes for Deh Maps, General Maps and Archives.
+
+Official portal: https://www.sindhzameen.gos.pk/default.aspx  
+Maps index: https://www.sindhzameen.gos.pk/maps.aspx  
+General maps index: https://sindhzameen.gos.pk/map/SindhMaps.aspx
+
+### What is available from the public interface
+
+- The General Maps index lists a province map, land-classification maps, riverine/Kacha-land maps and selected district base maps.
+- The currently visible district base-map list does not include Karachi's seven districts. It therefore does not solve the district polygon acquisition gap.
+- The portal provides Deh Maps as a separate service and a downloadable list of Dehs in Sindh.
+- The portal explicitly warns that unauthorized use, reproduction or misrepresentation of its official public data is prohibited and subject to legal action. It also states that portal information is for public-information purposes and carries no legal validity; certified documents must be obtained through a Revenue Service Center.
+- A Board of Revenue GIS page separately describes high-resolution satellite imagery and survey work for 93 Karachi Dehs, with mapping work reported for 72 of those Dehs in District West and Malir at the time of that page's account.
+
+### Important distinction for our map
+
+A Deh/cadastral map is not interchangeable with a Karachi district boundary polygon. It may be valuable later for understanding land divisions and settlement edges, but it is a separate administrative/cadastral layer with its own access and reuse restrictions.
+
+**Decision:** Do not scrape Deh Maps, reuse property/cadastral records, or treat a Deh map as a district boundary. Ask the Board of Revenue for the appropriate non-sensitive generalized administrative boundary data and explicit written permission for the intended commercial-game use.
+
+### Board of Revenue request route
+
+A separate request draft is stored at [Board of Revenue GIS Data Request Draft](bor-gis-data-request-draft.md). It requests only generalized district/subdivision/Deh boundary data and metadata, and asks for explicit permission and attribution terms. It does not request ownership records, CNIC-linked records, parcel ownership, or private property information.

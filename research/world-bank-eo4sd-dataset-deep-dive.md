@@ -16,7 +16,7 @@ The World Bank catalog describes spatially explicit transport-network and node i
 
 Catalog-listed resources:
 - Transport network 2017 ZIP: https://datacatalogfiles.worldbank.org/ddh-published/0040792/1/DR0050924/eo4sd_karachi_transport_2017_.zip
-- Transport network nodes 2017 ZIP: https://datacatalogfiles.worldbank.org/ddh-published/0040792/1/DR0050924/eo4sd_karachi_transport_nodes_2017.zip
+- Transport network nodes 2017 ZIP: https://datacatalogfiles.worldbank.org/ddh-published/0040792/1/DR0050923/eo4sd_karachi_node_2017.zip
 - Feature service: https://geowb.worldbank.org/hosting/rest/services/Hosted/updated_584141/FeatureServer
 - Operations report: linked from the catalog page.
 
@@ -38,10 +38,10 @@ Catalog-listed resources:
 The World Bank catalog describes spatial land-use / land-cover information for 2005 and 2017. It reports Level-3 detail in core urban areas covered by very-high-resolution imagery and Level-1 information in peri-urban areas covered by lower-resolution imagery.
 
 Catalog-listed resources include:
-- 2005 peri-urban ZIP: https://datacatalogfiles.worldbank.org/ddh-published/0041102/1/DR0051284/eo4sd_karachi_lulc_2005_periurban.zip
-- 2017 peri-urban ZIP: https://datacatalogfiles.worldbank.org/ddh-published/0041102/1/DR0051285/eo4sd_karachi_lulc_2017_periurban.zip
+- 2005 peri-urban ZIP: https://datacatalogfiles.worldbank.org/ddh-published/0041102/1/DR0051283/eo4sd_karachi_lulchr_2005.zip
+- 2017 peri-urban ZIP: https://datacatalogfiles.worldbank.org/ddh-published/0041102/1/DR0051284/eo4sd_karachi_lulchr_2017.zip
 - 2017 core-urban ZIP: https://datacatalogfiles.worldbank.org/ddh-published/0041102/1/DR0051286/eo4sd_karachi_lulcvhr_2017.zip
-- 2005 core-urban ZIP: https://datacatalogfiles.worldbank.org/ddh-published/0041102/1/DR0051287/eo4sd_karachi_lulcvhr_2005.zip
+- 2005 core-urban ZIP: https://datacatalogfiles.worldbank.org/ddh-published/0041102/1/DR0051285/eo4sd_karachi_lulcvhr_2005.zip
 - Multiple feature-service resources are listed on the catalog page.
 
 **Catalog licensing/access:** Public; Creative Commons Attribution 4.0 (CC BY 4.0). Contact listed: data@worldbank.org.
@@ -100,3 +100,13 @@ Before any of these candidates enter the canonical GIS project:
 - World Bank LULC catalog: https://datacatalog.worldbank.org/search/dataset/0041102/karachi-pakistan-land-use-land-cover-esa-eo4sd-urban
 - Microsoft Global ML Building Footprints: https://github.com/microsoft/GlobalMLBuildingFootprints
 - CDLA Permissive 2.0: https://cdla.dev/permissive-2-0/
+
+## 6. Link verification and acquisition attempt (2026-12-08)
+
+The World Bank catalog pages were reopened and the resource links were followed to verify their exact target URLs. The catalog currently lists the transport ZIP as 1.4 MB and the nodes ZIP as 362.6 KB; the land-use ZIPs are listed as 8.7 MB (2005 peri-urban), 7.4 MB (2017 peri-urban), and 3.9 MB each for 2005 and 2017 core-urban. Catalog metadata was last updated 2023-01-19, while the resource records show 2020-01-14 update dates. The catalog explicitly marks both datasets Public and CC BY 4.0.
+
+**Important correction:** The resource links previously transcribed in this document had incorrect resource identifiers for several ZIPs. They have now been corrected to match the actual links on the catalog pages. The nodes resource is `DR0050923/eo4sd_karachi_node_2017.zip`; the peri-urban LULC resources are `DR0051283/eo4sd_karachi_lulchr_2005.zip` and `DR0051284/eo4sd_karachi_lulchr_2017.zip`; the 2005 core-urban resource is `DR0051285/eo4sd_karachi_lulcvhr_2005.zip`.
+
+The archive URLs and Microsoft Azure CSV index were attempted through the available download/runtime access in this session, but the downloads failed before any bytes were retrieved. Therefore **no archive has been inspected, no CRS/schema/geometry claims are made, and no GIS data has been imported**. This is an access limitation, not evidence that the datasets or services are offline. The World Bank Feature Service and operations-report links also could not be opened by the available browser fetch. Retry through an ordinary browser or a GIS client when direct download access is available; preserve checksums and metadata on successful acquisition.
+
+Microsoft's current repository README states that the global building-footprint index was updated 2026-11-12, covers 30,108 tiles across 225 regions, and that the data is distributed under CDLA Permissive 2.0. The README also says the Pakistan 2023-10-02 update added approximately 14 million footprints from imagery dated 2018–2023. This remains country-wide information only; Karachi and Orangi coverage must be verified against the actual index before any tile is selected.

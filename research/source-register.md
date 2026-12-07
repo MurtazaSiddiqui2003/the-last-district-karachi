@@ -324,3 +324,13 @@ The Karachi-specific OSM seven-district snapshot remains comparison-only. Its re
 - Both list WFS zipped Shapefile/KML/WMS resources and EPSG:4326 coverage. Potentially useful as complementary major-road and local-street baselines, including for Orangi Town, subject to completeness QA.
 - Catalog access constraints quote ODbL attribution/share-alike, but the separate license field is empty and the catalog marks `isopen=false`. Obtain WFP clarification before commercial use; do not assume a definitive commercial grant from the metadata alone.
 - No layer geometry downloaded or inspected. Detailed review: [WFP Pakistan Road Network Assessment](wfp-pakistan-road-network-assessment.md).
+
+
+### Additional WFP ArcGIS road-service lead — 2026-12-08
+
+- WFP Geospatial Atlas Pakistan major-roads service: https://atlas.geospatial.wfp.org/server/rest/services/Hosted/glc_PAK_trs_roads_major_b_service/FeatureServer/0
+- Layer `glc_PAK_trs_roads_major_b` is polyline geometry in Web Mercator (WKID 102100 / EPSG:3857). Its schema includes road names/classes, one-way, surface, bridge/tunnel, lane count, road width and speed-limit fields.
+- The same schema includes data-sensitivity and sharing-policy fields, plus operational attributes such as physical status, passability, vehicle restrictions and information reliability. Copyright Text is blank and no commercial license is established by the service metadata.
+- **Hold:** do not query/export feature records or use this layer until WFP confirms intended audience, sharing policy, permitted commercial use and whether a generalized non-sensitive extract can be supplied. If authorized, exclude sensitive operational/logistics fields unless separately approved.
+- The WFP GeoNode WFS/WMS capabilities endpoints could not be retrieved in the current inspection environment. The World Bank/ESA Feature Service REST metadata endpoint also could not be retrieved. Catalog-level existence and licensing are documented, but no geometry has been downloaded or inspected.
+- Detailed findings and handling rules: [WFP Pakistan Road Network Assessment](wfp-pakistan-road-network-assessment.md).

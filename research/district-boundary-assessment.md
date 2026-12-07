@@ -195,3 +195,39 @@ The Sindh Planning & Development Board GIS page explicitly says its map is incom
 A third-party ArcGIS FeatureServer titled Pakistan Administrative District Boundary (Sindh) exposes polygon geometry, attributes DISTRICT and PROVINCE, spatial reference Web Mercator (3857), and a data edit date of 2024-09-09. It has no meaningful copyright text or source provenance in the layer metadata. It is a useful comparison candidate only; not approved as the canonical boundary and not yet downloaded or spatially validated. Its edit date is not proof that district boundaries were reviewed or corrected on that date.
 
 **Decision:** no canonical district geometry selected. Continue requesting generalized official GIS polygons from SMPA / relevant Sindh authorities and use the Commissioner Office inventory for administrative naming cross-checks. Compare any eventual candidate against the seven-district structure, current subdivision inventory, and Keamari split. Preserve historical boundary versions separately.
+
+
+## 2026-12-08 — Karachi-specific OSM district polygons discovered and inspected
+
+A Karachi-focused public mapping project publishes a seven-feature GeoJSON snapshot:
+- Data: https://github.com/huzaifaasim017/understandkarachi/blob/main/public/data/karachi-districts.geojson
+- Provenance notes: https://github.com/huzaifaasim017/understandkarachi/blob/main/public/data/README.md
+- Builder script: https://github.com/huzaifaasim017/understandkarachi/blob/main/scripts/build-districts.mjs
+
+The project documents its source as OpenStreetMap contributors, ODbL 1.0, snapshot date 2026-08-13. It identifies the seven source relations:
+- West / OSM name "Orangi District": 16347667
+- Central / "Nazimabad District": 16349281
+- East / "Gulshan District": 16350242
+- Korangi: 16350632
+- South / "Karachi District": 16350836
+- Keamari: 16351022
+- Malir: 16351916
+
+Inspection of the published GeoJSON:
+- FeatureCollection contains exactly seven Polygon features.
+- All seven exterior rings are closed.
+- Vertex counts per feature: West 170; Central 180; East 181; Korangi 124; South 116; Keamari 317; Malir 485 (counts include repeated closing coordinate).
+- Each feature currently contains one ring; the source builder states it aborts if inner members are present and required manual assignment.
+- Coordinate pairs are longitude/latitude and the file is GeoJSON; interpret as WGS84 longitude/latitude for this snapshot.
+- The project itself warns that these are orientation boundaries, may include broad maritime/peripheral extents, and should not be compared directly with Census 2023 land-area figures.
+
+**Assessment:** This is the strongest Karachi-specific openly inspectable seven-district polygon candidate found so far, and it is suitable for a controlled comparison/visual QA layer. It is NOT an authoritative cadastral boundary, legal survey, or confirmed current government boundary. OSM community mapping may contain errors or omissions; the OSM Pakistan project page specifically notes missing roads in Karachi outskirts, which reinforces that OSM completeness varies spatially.
+
+**Do not promote to canonical production geometry yet.** Required next checks:
+1. Compare all seven polygons against dated official PBS/SMPA/BOR records and the Commissioner Office's current district/subdivision inventory.
+2. Inspect current OSM relation tags/history and compare with the 2026-08-13 snapshot.
+3. Check inter-district gaps/overlaps, geometry validity, coastline/peripheral extent, and the West/Keamari boundary in particular.
+4. Obtain written commercial-use/legal review for ODbL database extraction and derivative-data obligations.
+5. Keep original OSM-derived data isolated from independently sourced official geometry and from game-world edits.
+
+The same project also publishes `karachi-network.geojson`, but its provenance README explicitly describes it as a manually simplified schematic of corridors, anchors and drainage—not a road extract. It is unsuitable for routing, surveying, travel-time estimation, or street-level geometry. Do not treat it as a substitute for OSM/official transport data.

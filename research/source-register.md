@@ -259,3 +259,13 @@ Sources:
 - https://commissionerkarachi.gos.pk/census
 
 The Karachi-specific OSM seven-district snapshot remains comparison-only. Its relation labels are not a substitute for official subdivision names, and the West–Keamari geometry still requires direct spatial QA and official confirmation.
+
+
+### Additional Karachi district polygon lead — 2026-12-08
+
+- ArcGIS-hosted service: https://services3.arcgis.com/iuNbZYJOrAYBrPyC/ArcGIS/rest/services/Karachi_Map_WFL1/FeatureServer
+- Layer 2, `Karachi_districts`, is polygon geometry with seven district categories (Central, East, Kaemari, Korangi, Malir, South, West), `District` and `Town` attributes, and service spatial reference WKID 102100 / Web Mercator (3857).
+- Layer data/schema last-edit timestamp reported as 2025-05-02 23:49:46; timezone not established.
+- Layer Description and Copyright Text are blank. Publisher, original source, boundary effective date, accuracy and reuse license remain unverified.
+- The service also contains unrelated household-level layers; these were not queried or extracted and are excluded from this project.
+- **Status: comparison lead only; do not export, adopt, or redistribute until provenance and explicit reuse rights are established.**

@@ -295,3 +295,32 @@ The containing service also exposes unrelated household-level point/statistical 
 5. Validate topology, district areas, shared edges and the West–Keamari seam independently.
 
 Source inspection: https://services3.arcgis.com/iuNbZYJOrAYBrPyC/ArcGIS/rest/services/Karachi_Map_WFL1/FeatureServer/layers
+
+
+## Additional official cartographic cross-checks — 2026-12-08
+
+### KWSSIP / KW&SC district and town map drawings
+
+A Karachi Water & Sewerage Services Improvement Project (KWSSIP) Volume III drawing set, prepared for the project by NESPAK, contains separate sheets titled **DISTRICT MAP KARACHI** and **TOWN MAP KARACHI**.
+
+- PDF: https://www.kwssip.gos.pk/wp-content/uploads/2024/02/Pkg-2A-Vol-3-Drawings.pdf
+- District map drawing: No. 4321/11/DM/01; dated October 2023; stated scale 1:450,000.
+- The district map labels Karachi West, Karachi Central, Karachi East, Karachi South, Keamari, Korangi and Malir, and distinguishes cantonment areas.
+- The town map sheet (No. 4321/11/TM/01) depicts the older town framework, including Orangi, Baldia, SITE, Kemari, North Karachi, North Nazimabad, Gulberg, Liaquatabad, Gulshan-e-Iqbal, Malir, Lyari, Saddar, Jamshed, Shah Faisal, Korangi, Landhi, Bin Qasim and Gadap.
+
+**Use:** a valuable dated cartographic cross-check for district relationships, coastal placement, town names and cantonment distinctions. It is not vector geometry, and its 1:450,000 scale is too small for street-level boundary tracing. The map's project boundary is not the Karachi administrative boundary.
+
+**Rights:** the inspected drawing does not establish a general commercial reuse license. Do not extract, trace or reproduce its cartography in the game without written permission from the relevant rights holder(s). Use only as a research reference for now.
+
+### Karachi Development Authority and Sindh Building Control Authority town-map indexes
+
+- KDA Town Map page: https://www.kda.gos.pk/contents/?id=94
+- SBCA Head Quarter jurisdiction maps: https://sbca.gos.pk/Head-Quarter
+
+Both official indexes publish town-map references for areas including Orangi, Baldia, SITE and Kemari/Keamari, as well as many other legacy towns. They are useful for identifying historic town-map sheets and checking local place relationships.
+
+**Important administrative-vintage warning:** these indexes use the earlier town framework and must not be treated as a current one-to-one representation of the Commissioner's 31 subdivisions or today's 25 Town Municipal Corporations. Preserve their vintage and administrative purpose in metadata. Map images are reference-only until reuse rights are confirmed.
+
+### West–Keamari implication
+
+The dated KWSSIP district map independently depicts Keamari as a distinct western/coastal district and Karachi West as a separate western urban district. This corroborates the broad separation but does not resolve the exact shared boundary line. The current Commissioner's subdivision inventory remains the administrative checklist; no map image should be used to infer a precise boundary without vector/notification evidence.

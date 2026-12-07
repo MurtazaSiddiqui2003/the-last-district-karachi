@@ -297,3 +297,13 @@ The Karachi-specific OSM seven-district snapshot remains comparison-only. Its re
 - Report graphics and map illustrations are separate from the dataset license; do not reproduce report figures. A World Bank publication map note warns that further permission is required for reuse of the map illustration.
 - Detailed inspection protocol: [World Bank / ESA Karachi Transport Network Access & Suitability Review](world-bank-transport-network-access-assessment.md).
 - **Decision:** advance to archive inspection; do not yet use as canonical roads or assume local/access street completeness.
+
+
+### Karachi shoreline and harbour geospatial leads — 2026-12-08
+
+- GeoDROP catalogue lists **Karachi Shoreline Change 1972–2020**, a vector shoreline-change dataset attributed to Ahsanullah et al., with a Figshare DOI landing page: https://doi.org/10.6084/m9.figshare.17151238. Historical comparison only; file schema, CRS, positional accuracy and license remain unverified.
+- Associated paper: https://doi.org/10.1080/19475705.2021.2009044. It studies multi-decadal shoreline morphology and erosion/accretion. Use for context, not as a substitute for current shoreline geometry.
+- GeoDROP also lists **Makran 1945 Tsunami — Bathymetric/Topographic DEM of Karachi Harbour**, with USGS DOI https://doi.org/10.5066/P9NHQW8M and catalogue-described 2018 data. This is a harbour-specific bathymetry/topography lead, not a general city DEM; vertical datum, resolution, license and regulatory suitability remain unverified.
+- SCDA's official GIS page says its base map was completed in May 2011 and describes physical-feature/mangrove data, land-use/land-cover mapping, a detailed road-network map and creek mapping. Ask for per-layer update dates; do not assume 2011 base-map currency.
+- Detailed notes and caveats: [Hydrography, Coastline & Drainage Assessment](hydrography-coastline-assessment.md).
+

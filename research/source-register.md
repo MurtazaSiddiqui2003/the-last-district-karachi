@@ -184,3 +184,10 @@ Source: https://github.com/microsoft/GlobalMLBuildingFootprints
 The GHSL direct-download page currently identifies GHS-BUILT-H R2023A, epoch 2018, at 100 m in Mollweide coordinates. This is a broad area-level height indicator, not building-level geometry.
 
 Source: https://human-settlement.emergency.copernicus.eu/download.php?ds=builtH
+
+
+### Built-environment dataset access check — 2026-12-07
+
+- Reopened the World Bank / ESA EO4SD-Urban Karachi LULC catalog. It lists separate 2005/2017 core-urban and peri-urban ZIP resources plus vector Feature Service resources. The catalog explicitly marks the dataset Public and CC BY 4.0. Actual archive contents, metadata sidecars, class schema, CRS and geometry remain uninspected; no import approved.
+- Rechecked Microsoft's official Global ML Building Footprints repository. It publishes a coverage GeoJSON and country/quadkey CSV index under CDLA Permissive 2.0. The latest visible 2026-11-12 release notes do not identify new Pakistan coverage; the latest explicitly named Pakistan contribution remains 2023-10-02. The coverage and index endpoints could not be opened in the current inspection environment, so Karachi/Orangi coverage remains unverified.
+- No files were downloaded or processed. Detailed access-check notes: [built-environment assessment](built-environment-assessment.md).

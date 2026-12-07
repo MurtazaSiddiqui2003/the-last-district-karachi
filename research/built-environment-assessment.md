@@ -179,3 +179,40 @@ The project README exposes a coverage GeoJSON and country/quadkey download index
 Sources:
 - Microsoft Global ML Building Footprints repository and release notes: https://github.com/microsoft/GlobalMLBuildingFootprints
 - Coverage GeoJSON is linked from the repository README.
+
+
+## 13. Dataset access check — 2026-12-07
+
+### World Bank / ESA EO4SD-Urban Karachi LULC
+
+The World Bank catalog page was opened and its resource inventory reconfirmed. It lists:
+- 2005 peri-urban ZIP (8.7 MB);
+- 2017 peri-urban ZIP (7.4 MB);
+- 2005 core-urban ZIP (3.9 MB);
+- 2017 core-urban ZIP (3.9 MB);
+- multiple vector Feature Service resources;
+- a Karachi operations report.
+
+The catalog explicitly identifies the product as Public and licensed CC BY 4.0. The catalog page does not itself expose the contents of the ZIPs or the complete feature schema. No ZIP, feature service, or metadata sidecar has yet been downloaded or inspected in GIS.
+
+**Decision remains:** high-priority candidate for broad land-use/morphology context, not approved for production import until raw metadata, class definitions, CRS, spatial extent, imagery vintage and geometry are inspected.
+
+Catalog: https://datacatalog.worldbank.org/search/dataset/0041102/karachi-pakistan-land-use-land-cover-esa-eo4sd-urban
+
+### Microsoft building-footprint coverage endpoint check
+
+The official repository README confirms:
+- the project publishes a coverage GeoJSON and a country/quadkey download index;
+- the dataset is licensed CDLA Permissive 2.0;
+- the latest visible release note on 2026-12-07 is dated 2026-11-12 and its new contributions are for Germany, Switzerland and France;
+- the latest explicitly identified Pakistan contribution remains the 2023-10-02 update.
+
+The official coverage GeoJSON and current CSV index links were identified, but the web inspection environment could not open either endpoint. Therefore **Karachi/Orangi tile intersection remains unverified**. Do not acquire or claim local coverage until the coverage polygon/index is successfully inspected using an approved data-access method.
+
+Repository: https://github.com/microsoft/GlobalMLBuildingFootprints
+Coverage GeoJSON: https://minedbuildings.z5.web.core.windows.net/global-buildings/buildings-coverage.geojson
+Current index: https://bfppub.blob.core.windows.net/$web/2026-11-12/dataset-links.csv
+
+### Acquisition status
+
+No dataset was downloaded, clipped, transformed, imported or committed in this access check. The next step is a controlled metadata/sample inspection, preserving the original archive, license text, release identifier and checksum before any processing.

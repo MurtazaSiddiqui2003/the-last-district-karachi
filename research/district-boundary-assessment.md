@@ -1,0 +1,108 @@
+# Karachi District Boundary Assessment — v0.1
+
+**Project:** The Last District: Karachi  
+**Milestone:** Master Geographic Map v0.1  
+**Review date:** 2026-12-07  
+**Status:** Source assessment complete; authoritative digital polygon acquisition unresolved.
+
+## Executive finding
+
+The seven-district administrative structure is corroborated by the Commissioner Office Karachi. However, this review did **not** establish a publicly downloadable, clearly licensed, current official vector dataset for all seven Karachi district polygons.
+
+We therefore have an administrative reference, several comparison datasets, and a credible route to request authoritative geometry — but we do not yet have approved district-boundary geometry to place in the canonical GIS workspace.
+
+**Decision:** Do not trace the official map image, promote third-party polygons to authoritative status, or start detailed district/neighbourhood blockout yet.
+
+## Seven-district reference inventory
+
+The Commissioner Office Karachi's Area & Maps page lists Karachi Division as 3,527 km², divided into seven districts and 31 subdivisions:
+
+1. Karachi Central
+2. Karachi East
+3. Karachi South
+4. Karachi West
+5. Keamari
+6. Korangi
+7. Malir
+
+The same page provides a subdivision inventory and area/population figures. These figures are useful as reference attributes, but they are not a replacement for polygon geometry or a legal boundary notification.
+
+Official reference: https://commissionerkarachi.gos.pk/area-maps
+
+## Candidate source assessment
+
+| Source | What it establishes | Suitability | Current decision |
+|---|---|---|---|
+| Commissioner Office Karachi — Area & Maps | Current published seven-district / 31-subdivision inventory; division area context; map image | Strong official administrative reference, but no vector download identified | Use as the administrative index; seek boundary data separately |
+| Pakistan Bureau of Statistics — GIS | PBS explains administrative boundaries can change between censuses; describes GIS production and 2023 census mapping | Official census geography and administrative cross-check; not automatically a current legal boundary source | Use as an official cross-check and potential data-request route |
+| PBS 2017 Provincial Census Report — Sindh | Karachi Division map showing seven districts, roads, railway, rivers/creeks/drains, water bodies and localities; map source credited to Survey of Pakistan, Provincial Board of Revenue and PBS | Useful historical cartographic reference; not current vector geometry | Historical comparison only |
+| Board of Revenue Sindh geodatabase page | Search-indexed page describes a GIS-based survey of Karachi's 93 Dehs and high-resolution land-demarcation work | Potentially valuable primary cadastral source; public page was inaccessible during this review and downloadable district polygons were not confirmed | Follow up with the department; do not assume access or license |
+| Sindh P&D GIS Map | Explicitly says map is incomplete; boundary source is OCHA and Keamari split is from OSM | Useful comparison and provenance clue | Comparison only |
+| OCHA / WFP Pakistan admin boundaries (2022-09-09) | Downloadable admin level 0–3 shapefile and geodatabase are listed | Useful independent baseline; catalog page reports no license provided, and vintage predates later boundary changes | Do not adopt until direct metadata/license and Karachi alignment are checked |
+| Third-party ArcGIS Sindh district FeatureServer | Polygon layer with DISTRICT and PROVINCE attributes; data last edited 2024-09-09; Web Mercator (3857) | Technically inspectable but publisher/provenance/license unclear | Comparison only; never label authoritative |
+
+## Important technical and legal cautions
+
+### PBS census geography is not automatically a legal boundary
+
+PBS explicitly notes that administrative boundaries can change between censuses, and that boundaries are frozen for census operations. Census enumeration blocks are designed for statistical coverage and may use roads, streams, railways and other identifiable features. These are valuable references, but the census vintage and administrative purpose must be retained in metadata.
+
+PBS GIS: https://www.pbs.gov.pk/gis/
+
+### The 2017 Karachi map is a reference, not a GIS source
+
+The PBS 2017 Sindh report contains a Karachi Division map with the seven districts and several physical/transport features. Its source credit names Survey of Pakistan, Provincial Board of Revenue and PBS. It is appropriate for historical visual cross-checking, not for tracing a supposedly current boundary without corroboration.
+
+Report: https://www.pbs.gov.pk/wp-content/uploads/2020/07/pcr_sindh.pdf#page=116
+
+### OCHA/WFP candidate requires license verification
+
+A CKAN catalog entry lists the 2022-09-09 Pakistan admin-level 0–3 shapefile and geodatabase, but the catalog page displays “No License Provided.” The underlying HDX dataset metadata and file-level terms must be inspected before any use or redistribution. A dataset being downloadable does not itself grant permission to use it in a commercial game.
+
+Catalog: https://ckan.rimes.int/dataset/pakistan-subnational-administrative-boundaries  
+Underlying dataset: https://data.humdata.org/dataset/cod-ab-pak
+
+### Sindh P&D map is explicitly incomplete
+
+The P&D page says its map is under development and incomplete. It identifies OCHA boundaries and an OSM-derived Keamari split. It is therefore a comparison layer, not our final authority.
+
+Source: https://pnd.gos.pk/gis-map
+
+## Recommended acquisition path
+
+1. **Primary request:** Seek the latest Karachi Division district/subdivision boundary vector data and relevant notification/reference date from the Government of Sindh Board of Revenue / Survey of Pakistan or the Commissioner Office.
+2. **PBS cross-check:** Ask PBS GIS for the 2023 Karachi district and relevant administrative-unit boundary layer, its metadata, and its permitted-use terms.
+3. **Independent comparison:** Once permission and metadata are known, inspect the OCHA/WFP 2022 layer and the third-party ArcGIS service as comparison candidates.
+4. **Validation:** Compare all seven polygons, district names, topology, area totals, coast/creek edges and subdivision assignments. Keep disagreements in a dedicated uncertainty layer.
+5. **Approval:** Only after source, date, CRS, geometry, and license are established should one dataset become the canonical administrative layer.
+
+PBS provides a Data Information Request Form. It requires personal/contact details, so no request has been submitted on the user's behalf.
+
+Request page: https://www.pbs.gov.pk/data-information-request-form/
+
+Board of Revenue GIS lead: https://bor.sindh.gov.pk/geodatabase
+
+## Metadata required with any supplied boundary file
+
+- Issuing department and responsible office
+- Dataset title and official reference/notification number
+- Effective date and last revision date
+- Administrative level represented
+- CRS / EPSG code and datum
+- Geometry format and scale/accuracy
+- Attribute definitions and district/subdivision codes
+- License, permitted uses, attribution, and redistribution conditions
+- Known exclusions, disputed edges, and topology limitations
+
+## Current milestone status
+
+- [x] Seven-district inventory corroborated against the Commissioner Office page
+- [x] PBS boundary-change caveat documented
+- [x] Historical PBS map identified and its credited source recorded
+- [x] Candidate datasets and limitations assessed
+- [ ] Current official digital district polygons obtained
+- [ ] License and reuse rights confirmed
+- [ ] CRS and geometry validated
+- [ ] Canonical district layer approved
+
+**Checkpoint A remains open.** No production district geometry has been downloaded, traced, transformed, or committed as part of this assessment.

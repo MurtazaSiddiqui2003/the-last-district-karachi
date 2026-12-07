@@ -307,3 +307,12 @@ The Karachi-specific OSM seven-district snapshot remains comparison-only. Its re
 - SCDA's official GIS page says its base map was completed in May 2011 and describes physical-feature/mangrove data, land-use/land-cover mapping, a detailed road-network map and creek mapping. Ask for per-layer update dates; do not assume 2011 base-map currency.
 - Detailed notes and caveats: [Hydrography, Coastline & Drainage Assessment](hydrography-coastline-assessment.md).
 
+
+
+### World Bank Pakistan Road Improvement Dataset — 2026-12-08
+
+- Catalog: https://datacatalog.worldbank.org/search/dataset/0067214/pakistan-road-improvement-dataset-2000-2020
+- Public CC BY 4.0 dataset covering major roads across Pakistan, approximately 20,900 km, with historical road condition/improvement information for 2000–2020.
+- Catalog describes GeoJSON line files in WGS84 and notes that condition coding was based on satellite imagery at approximately 5 km intervals, with some temporal interpolation.
+- Useful only as a historical cross-check for major corridors and road investment/change; not a complete Karachi street network and not a current surface-condition inventory.
+- No files downloaded or inspected. Detailed suitability notes: [World Bank Pakistan Road Improvement Dataset Assessment](world-bank-pakistan-road-improvement-dataset-assessment.md).

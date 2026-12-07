@@ -210,3 +210,24 @@ The World Bank catalog (metadata updated 2026-11-09) describes approximately 20,
 Important limitations: observations were manually coded from historical high-resolution imagery at points approximately 5 km apart, with nearest-point assignment and interpolation for missing observations. It is not a comprehensive city-street network and cannot substitute for detailed Karachi street geometry. Potential role: broad historical validation of major roads after downloading and inspecting the GeoJSON schema and Karachi intersection/coverage. No file has been downloaded or imported.
 
 Microsoft building footprints remain a separate candidate only. Official README confirms EPSG:4326, CDLA Permissive 2.0, country-level Pakistan contributions, and limitations in dense urban areas; Karachi/Orangi tile coverage is not yet verified because the published index could not be retrieved in this environment.
+
+
+## 2026-12-08 source and acquisition follow-up
+
+### Geofabrik / OpenStreetMap Pakistan extract
+
+Official extract page: https://download.geofabrik.de/asia/pakistan/
+
+At inspection, Geofabrik offered a current Pakistan PBF (~151 MB), Shapefile ZIP (~358 MB) and GeoPackage ZIP (~361 MB), with daily-updated extract timestamps. The page explicitly attributes the data to OpenStreetMap contributors and links ODbL 1.0. The PBF is the preferred raw archival candidate because it retains richer OSM tagging; filtered derivatives should be generated separately for roads, buildings, waterways, land use, amenities and transport nodes.
+
+A city-sized or corridor-sized custom extract via HOT Export Tool (https://export.hotosm.org/) may reduce transfer and processing costs. HOT supports Shapefile, KML, SQLite and MBTiles exports from OSM. Either route inherits OSM's ODbL obligations. Keep the OSM-derived source database and derivatives clearly segregated; do not assume that a commercial game asset automatically avoids share-alike obligations. Obtain legal review of the proposed transformation/distribution model before production integration.
+
+### Pakistan Road Improvement Dataset
+
+The official World Bank page now exposes resource links and confirms the five-year panel is 26.2 MB, 10-year panel 13.1 MB, 2-year panel 65.6 MB, annual panel 137.7 MB, and four-year panel 32.8 MB. The dataset is public CC BY 4.0, WGS84 GeoJSON, temporal coverage 2000–2020. Its methodology samples conditions at points approximately 5 km apart and interpolates; it is for major-road investment research, not street geometry. It may be useful for historic major-road existence/condition cross-checks only. The blob host download was not accessible through the browser tool, so no file bytes/schema were inspected.
+
+### Administrative boundaries
+
+The Commissioner Office Karachi page confirms the seven-district, 31-subdivision administrative inventory but publishes no vector download. The P&D GIS page says its boundary layer comes from OCHA and Keamari is split from OSM, and warns the map is incomplete. A third-party ArcGIS district polygon layer exists (EPSG:3857; DISTRICT and PROVINCE attributes; data edit date 2024-09-09), but has unclear provenance and license. Treat it only as a comparison candidate. No boundary geometry has been downloaded or selected as canonical.
+
+**Current acquisition status:** no road, boundary, or building geometry has been imported. Next practical route is to retrieve a Karachi-only OSM extract through HOT Export or a trusted OSM extract service, inspect metadata and feature coverage, and keep it as a quarantined candidate pending ODbL/legal review. Official district polygon acquisition remains an outstanding request.

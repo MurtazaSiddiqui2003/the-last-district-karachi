@@ -316,3 +316,11 @@ The Karachi-specific OSM seven-district snapshot remains comparison-only. Its re
 - Catalog describes GeoJSON line files in WGS84 and notes that condition coding was based on satellite imagery at approximately 5 km intervals, with some temporal interpolation.
 - Useful only as a historical cross-check for major corridors and road investment/change; not a complete Karachi street network and not a current surface-condition inventory.
 - No files downloaded or inspected. Detailed suitability notes: [World Bank Pakistan Road Improvement Dataset Assessment](world-bank-pakistan-road-improvement-dataset-assessment.md).
+
+
+### WFP Pakistan road-network layers — 2026-12-08
+
+- WFP publishes separate OSM-derived Pakistan-wide layers for **main roads** (`geonode:pak_trs_roads_osm`) and **streets/pathways** (`geonode:pak_trs_streets_osm`). Each catalog says it excludes the other class and describes near-real-time updates from OSM.
+- Both list WFS zipped Shapefile/KML/WMS resources and EPSG:4326 coverage. Potentially useful as complementary major-road and local-street baselines, including for Orangi Town, subject to completeness QA.
+- Catalog access constraints quote ODbL attribution/share-alike, but the separate license field is empty and the catalog marks `isopen=false`. Obtain WFP clarification before commercial use; do not assume a definitive commercial grant from the metadata alone.
+- No layer geometry downloaded or inspected. Detailed review: [WFP Pakistan Road Network Assessment](wfp-pakistan-road-network-assessment.md).

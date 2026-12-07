@@ -59,7 +59,7 @@ Critical checks:
 5. Treat missing height as unknown, not one storey or zero height.
 6. Keep the original dataset separate from corrected/game-ready geometry.
 
-Published project evaluation reports regional metrics, not a Karachi-specific accuracy guarantee. Do not present global or South Asia averages as local validation.
+Published project evaluation reports regional metrics, not a Karachi-specific accuracy guarantee. Do not present global or South Asia averages as local validation. The repository's latest visible release notes as of 2026-12-07 report a 2026-11-12 refresh affecting Germany, Switzerland and France; the latest explicitly identified Pakistan contribution remains the 2023-10-02 update (about 14 million footprints across Pakistan). The current global tile-coverage count is not proof that Karachi has a tile in the latest partition. The country/quadkey index and coverage GeoJSON must be queried to establish actual Karachi and Orangi coverage before acquisition.
 
 **Initial decision:** high-priority footprint candidate, but do not assume coverage or completeness until a Karachi sample is checked.
 
@@ -168,3 +168,14 @@ No individual building, household, landowner or resident should be inferred from
 5. Seek current authorized municipal/planning land-use and open-space GIS, with written commercial reuse terms.
 
 **Not yet done:** no dataset has been downloaded, clipped, imported, traced, merged or committed. This document records research and candidate evaluation only.
+
+
+## 12. Release currency check — 2026-12-07
+
+The Microsoft Global ML Building Footprints repository was rechecked against its current release notes. The latest visible release note is dated 2026-11-12 and describes new footprints/heights for Germany, Switzerland and France. The latest explicitly described Pakistan contribution remains the 2023-10-02 update, which added/updated approximately 14 million Pakistan footprints from 2018–2023 imagery. The current tile count and refresh date must not be misrepresented as a new Pakistan/ Karachi capture.
+
+The project README exposes a coverage GeoJSON and country/quadkey download index. Before any import, query the actual tile coverage intersecting Karachi and the Orangi Town test area, then preserve the exact partition URL, release date and checksum. Do not infer local coverage from the Pakistan-wide headline count.
+
+Sources:
+- Microsoft Global ML Building Footprints repository and release notes: https://github.com/microsoft/GlobalMLBuildingFootprints
+- Coverage GeoJSON is linked from the repository README.

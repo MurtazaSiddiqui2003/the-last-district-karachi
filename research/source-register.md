@@ -277,3 +277,12 @@ The Karachi-specific OSM seven-district snapshot remains comparison-only. Its re
 - **Karachi Development Authority Town Map index:** https://www.kda.gos.pk/contents/?id=94 — official legacy town-map references, including Orangi, Baldia, SITE, Kemari and other former towns. Administrative vintage differs from current district/subdivision/TMC systems; map reuse rights not established.
 - **Sindh Building Control Authority jurisdiction maps:** https://sbca.gos.pk/Head-Quarter — official town/district map index with town map references. Same legacy-town and rights caveats apply.
 - **Administrative-vintage rule:** legacy town maps are historical/local reference layers, not substitutes for current Commissioner district/subdivision polygons or today's TMC boundaries.
+
+
+### Government GIS vintage and coverage checks — 2026-12-08
+
+- **PDMA Sindh Hazard & Risk Atlases:** https://pdma.gos.pk/hazard-risk-atlases/ — current portal exposes district atlas downloads and explicitly says Karachi West district information also includes Keamari. This is a warning that some official atlas products use an older or grouped reporting geography. Do not use as current seven-district geometry without verifying atlas date and administrative definition.
+- **RSU Sindh School GIS:** https://rsusindh.gov.pk/programs/onlineGIS.php — visible Karachi selector lists Central, East, Korangi, Malir, South and West, but not Keamari separately. Treat as a portal coverage/data-vintage limitation, not evidence that Keamari is not a current district. Possible later POI reference for school facilities only after checking source date, coordinate precision, privacy and reuse terms.
+- **Sindh P&D GIS:** https://pnd.gos.pk/gis-map — still explicitly incomplete; its page says boundaries are OCHA-derived and Keamari is split from OSM. Comparison only.
+
+**Administrative-vintage rule:** the Commissioner Office's current seven-district / 31-subdivision inventory, PDMA atlas reporting geography and RSU school GIS selector are not interchangeable. Keep each as a separate dated reference and do not merge them into canonical boundaries without authoritative polygon/notification evidence.

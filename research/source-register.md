@@ -286,3 +286,14 @@ The Karachi-specific OSM seven-district snapshot remains comparison-only. Its re
 - **Sindh P&D GIS:** https://pnd.gos.pk/gis-map — still explicitly incomplete; its page says boundaries are OCHA-derived and Keamari is split from OSM. Comparison only.
 
 **Administrative-vintage rule:** the Commissioner Office's current seven-district / 31-subdivision inventory, PDMA atlas reporting geography and RSU school GIS selector are not interchangeable. Keep each as a separate dated reference and do not merge them into canonical boundaries without authoritative polygon/notification evidence.
+
+
+### World Bank / ESA EO4SD-Urban Karachi transport network — 2026-12-08
+
+- Catalog: https://datacatalog.worldbank.org/search/dataset/0040792/karachi-pakistan-transport-network-esa-eo4sd-urban
+- Named 2017 Karachi transport network and nodes products plus a Feature Service and operations report are listed. Catalog classifies the data Public and states CC BY 4.0; metadata last updated 2023-01-19.
+- Catalog description says the transport network was initially identified from OSM and updated through interpretation of very-high-resolution satellite imagery. Useful as a historical/independent comparison network, not automatically a current or complete street inventory.
+- Network and node ZIPs have not yet been downloaded or inspected; CRS, schema, feature counts, coverage and positional accuracy remain unknown.
+- Report graphics and map illustrations are separate from the dataset license; do not reproduce report figures. A World Bank publication map note warns that further permission is required for reuse of the map illustration.
+- Detailed inspection protocol: [World Bank / ESA Karachi Transport Network Access & Suitability Review](world-bank-transport-network-access-assessment.md).
+- **Decision:** advance to archive inspection; do not yet use as canonical roads or assume local/access street completeness.

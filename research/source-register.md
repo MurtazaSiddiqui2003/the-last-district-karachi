@@ -269,3 +269,11 @@ The Karachi-specific OSM seven-district snapshot remains comparison-only. Its re
 - Layer Description and Copyright Text are blank. Publisher, original source, boundary effective date, accuracy and reuse license remain unverified.
 - The service also contains unrelated household-level layers; these were not queried or extracted and are excluded from this project.
 - **Status: comparison lead only; do not export, adopt, or redistribute until provenance and explicit reuse rights are established.**
+
+
+### Additional official map references — 2026-12-08
+
+- **KWSSIP / KW&SC / NESPAK drawing set:** https://www.kwssip.gos.pk/wp-content/uploads/2024/02/Pkg-2A-Vol-3-Drawings.pdf — includes October 2023 Karachi district and town map sheets at 1:450,000. Useful for broad district/town/cantonment relationships and map cross-checking; not GIS vector geometry. No general commercial reuse license established; do not trace or reproduce.
+- **Karachi Development Authority Town Map index:** https://www.kda.gos.pk/contents/?id=94 — official legacy town-map references, including Orangi, Baldia, SITE, Kemari and other former towns. Administrative vintage differs from current district/subdivision/TMC systems; map reuse rights not established.
+- **Sindh Building Control Authority jurisdiction maps:** https://sbca.gos.pk/Head-Quarter — official town/district map index with town map references. Same legacy-town and rights caveats apply.
+- **Administrative-vintage rule:** legacy town maps are historical/local reference layers, not substitutes for current Commissioner district/subdivision polygons or today's TMC boundaries.

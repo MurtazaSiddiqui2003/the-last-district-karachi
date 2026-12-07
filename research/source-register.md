@@ -218,3 +218,13 @@ Sources:
 - SMPA contact: https://smpa.gos.pk/contact-us/
 - CLICK property survey: https://www.click.gos.pk/public/kps
 - SCDA GIS: https://scda.sindh.gov.pk/gis
+
+
+### 2026-12-08 follow-up: boundary and road data access
+
+- Commissioner Office Karachi, Area & Maps: https://commissionerkarachi.gos.pk/area-maps — current official seven-district / 31-subdivision inventory; reference only, no downloadable vector polygons identified.
+- Sindh P&D GIS: https://pnd.gos.pk/gis-map — explicitly incomplete; page says boundaries are sourced from OCHA and Keamari is split from OSM. Comparison/context only.
+- Third-party Sindh district polygon FeatureServer: https://services5.arcgis.com/sjP4Ugu5s0dZWLjd/ArcGIS/rest/services/Pakistan_Administrative_district_boundary_Sindh/FeatureServer/0 — polygon layer, DISTRICT/PROVINCE attributes, EPSG:3857, data edit date 2024-09-09; provenance/license unclear, not canonical.
+- Geofabrik Pakistan OSM extract: https://download.geofabrik.de/asia/pakistan/ — daily PBF (~151 MB at inspection), free Shapefile and GeoPackage extracts (~358/361 MB). ODbL 1.0. Current practical candidate for road/building/waterway/POI extraction, but not yet downloaded or imported; maintain OSM-derived database separately and resolve Produced Work/database share-alike obligations before production.
+- HOT Export Tool: https://export.hotosm.org/ — can create area-specific extracts from OSM in formats including Shapefile, KML, SQLite and MBTiles; useful to avoid downloading full Pakistan extract. Output inherits OSM data licensing obligations.
+- World Bank Pakistan Road Improvement Dataset (2000–2020): https://datacatalog.worldbank.org/search/dataset/0067214/pakistan-road-improvement-dataset-2000-2020 — public CC BY 4.0; major roads only, historical, GeoJSON WGS84; not a complete urban street map.

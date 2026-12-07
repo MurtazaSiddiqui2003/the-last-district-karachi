@@ -75,3 +75,18 @@ If any resource-specific metadata, embedded notices or source terms conflict wit
 - World Bank dataset catalog: https://datacatalog.worldbank.org/search/dataset/0040792/karachi-pakistan-transport-network-esa-eo4sd-urban
 - World Bank EO4SD-Urban Karachi Operations Report (catalog resource).
 - World Bank publication map reuse caution: https://documents1.worldbank.org/curated/en/455711581495504073/pdf/The-Hidden-Wealth-of-Cities-Creating-Financing-and-Managing-Public-Spaces.pdf#page=150
+
+
+## Direct catalog resources and access test — 2026-12-08
+
+The World Bank catalog exposes the following direct resources:
+
+- Feature Service: https://geowb.worldbank.org/hosting/rest/services/Hosted/updated_584141/FeatureServer
+- Network ZIP: https://datacatalogfiles.worldbank.org/ddh-published/0040792/1/DR0050924/eo4sd_karachi_transport_2017_.zip
+- Nodes ZIP: https://datacatalogfiles.worldbank.org/ddh-published/0040792/1/DR0050923/eo4sd_karachi_node_2017.zip
+
+The catalog page was opened and its resource links followed. The Feature Service endpoint and ZIP binary resources returned access errors in the current research environment. This is an access-path limitation, not evidence that the resources are unavailable to ordinary users. No archive was acquired or inspected.
+
+The catalog confirms both ZIP resources were last updated 2020-01-14, and the network ZIP is approximately 1.4 MB while the nodes ZIP is approximately 362.6 KB. The catalog's overall metadata was last updated 2023-01-19. The source remains a 2017 historical product; do not describe it as current.
+
+**Next technical attempt:** access the Feature Service through a normal browser or QGIS using the exact service URL, or download the catalog-listed ZIPs manually. Record file checksums and inspect the archive sidecars before any import.

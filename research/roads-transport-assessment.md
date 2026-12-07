@@ -231,3 +231,22 @@ The official World Bank page now exposes resource links and confirms the five-ye
 The Commissioner Office Karachi page confirms the seven-district, 31-subdivision administrative inventory but publishes no vector download. The P&D GIS page says its boundary layer comes from OCHA and Keamari is split from OSM, and warns the map is incomplete. A third-party ArcGIS district polygon layer exists (EPSG:3857; DISTRICT and PROVINCE attributes; data edit date 2024-09-09), but has unclear provenance and license. Treat it only as a comparison candidate. No boundary geometry has been downloaded or selected as canonical.
 
 **Current acquisition status:** no road, boundary, or building geometry has been imported. Next practical route is to retrieve a Karachi-only OSM extract through HOT Export or a trusted OSM extract service, inspect metadata and feature coverage, and keep it as a quarantined candidate pending ODbL/legal review. Official district polygon acquisition remains an outstanding request.
+
+
+## 2026-12-08 — Karachi-area OSM extraction route and completeness warning
+
+### City-scale extraction services
+- HOT Export Tool: https://export.hotosm.org/v3/ — user-defined area, selectable OSM features, GeoPackage, Shapefile, GeoJSON, KML, FlatGeobuf and other formats. Current workflow requires an OpenStreetMap account to create an export. ODbL 1.0.
+- BBBike Extract: https://extract.bbbike.org/?lang=en — custom polygon/bounding-box extracts, PBF, GeoJSON, GeoPackage, Shapefile and other formats. Service documentation says it sends a download link by email; a custom extract is not an immediately available static file. ODbL 1.0.
+- BBBike city extracts: https://data.bbbike.org/osm/ — pre-generated city/region extracts, but Karachi was not verified as a ready-made city entry in this inspection.
+
+**Acquisition status:** no Karachi road extract has been downloaded. The HOT export workflow requires account sign-in; BBBike custom extraction requires submitting an area and email and then retrieving its generated export. Do not invent or submit an email address. A future user-authorized export can use a custom polygon or a carefully bounded Karachi-wide rectangle; use GeoPackage or PBF to preserve OSM tags and avoid Shapefile field-name limitations.
+
+### Coverage quality warning
+The OSM Pakistan community's own WikiProject page explicitly reports that many roads are missing on Karachi's outskirts and that many roads are missing in Karachi generally. Therefore OSM is a useful current baseline and gap-finding layer, not a complete street inventory. QA must be district- and neighborhood-specific, with special attention to peripheral settlements, service lanes, alleys, footpaths, bridges, underpasses and nullah crossings.
+
+Sources:
+- HOT Export Tool: https://www.hotosm.org/en/tools-resources/tech-product-suite/hot-export-tool/
+- BBBike extraction help: https://extract.bbbike.org/extract.html
+- OSM Pakistan mapping status: https://wiki.openstreetmap.org/wiki/WikiProject_Pakistan
+- Geofabrik Pakistan extract: https://download.geofabrik.de/asia/pakistan/

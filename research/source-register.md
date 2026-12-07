@@ -173,3 +173,14 @@ Sources:
 - World Bank / ESA EO4SD-Urban informal settlements: https://datacatalog.worldbank.org/search/dataset/0039832/karachi-pakistan-informal-settlements-esa-eo4sd-urban
 - Koh-e-Atlas Karachi: https://darlab-pakistan.github.io/koh-e-atlas/
 - OpenStreetMap copyright: https://www.openstreetmap.org/copyright
+
+
+### Building-footprint release currency clarification — 2026-12-07
+
+The Microsoft Global ML Building Footprints repository was checked again. Its latest visible release note (2026-11-12) describes additions for Germany, Switzerland and France; the latest explicitly identified Pakistan contribution remains the 2023-10-02 update (approximately 14 million Pakistan footprints). The global tile count/current refresh date is not evidence of a new Karachi capture. Karachi and Orangi Town tile coverage must be confirmed from the project's coverage GeoJSON and country/quadkey index before acquisition.
+
+Source: https://github.com/microsoft/GlobalMLBuildingFootprints
+
+The GHSL direct-download page currently identifies GHS-BUILT-H R2023A, epoch 2018, at 100 m in Mollweide coordinates. This is a broad area-level height indicator, not building-level geometry.
+
+Source: https://human-settlement.emergency.copernicus.eu/download.php?ds=builtH

@@ -199,3 +199,14 @@ Keep separate layers for:
 - Sindh Master Plan Authority: https://smpa.gos.pk/
 - Greater Karachi Regional Plan 2047 inception-report listing: https://www.scribd.com/document/896413471/Inception-Report-Greater-Karachi-Regional-Plan-2047
 - Karachi Mobility Project / Yellow Line: https://kmp.gos.pk/
+
+
+## Additional candidate: World Bank Pakistan Road Improvement Dataset (2000–2020)
+
+Catalog: https://datacatalog.worldbank.org/search/dataset/0067214/pakistan-road-improvement-dataset-2000-2020
+
+The World Bank catalog (metadata updated 2026-11-09) describes approximately 20,900 km of major roads, including motorways, OSM trunk roads, and additional National Highway Authority roads. It is distributed as GeoJSON line files in WGS84 for annual and grouped time periods; catalog classification is Public and license is CC BY 4.0. The dataset records historical road existence and condition/improvement through 2020, not current 2026 conditions.
+
+Important limitations: observations were manually coded from historical high-resolution imagery at points approximately 5 km apart, with nearest-point assignment and interpolation for missing observations. It is not a comprehensive city-street network and cannot substitute for detailed Karachi street geometry. Potential role: broad historical validation of major roads after downloading and inspecting the GeoJSON schema and Karachi intersection/coverage. No file has been downloaded or imported.
+
+Microsoft building footprints remain a separate candidate only. Official README confirms EPSG:4326, CDLA Permissive 2.0, country-level Pakistan contributions, and limitations in dense urban areas; Karachi/Orangi tile coverage is not yet verified because the published index could not be retrieved in this environment.

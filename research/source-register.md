@@ -92,3 +92,26 @@ Source: https://dataspace.copernicus.eu/explore-data/data-collections/copernicus
 ## Data acquisition status
 
 No raw GIS datasets have been downloaded, transformed, or committed in this review. This entry records source discovery and evaluation only.
+
+
+### Karachi district-boundary assessment — 2026-12-07
+
+A focused review of district-boundary acquisition has been recorded in [Karachi District Boundary Assessment — v0.1](../research/district-boundary-assessment.md).
+
+New findings:
+- The Commissioner Office Area & Maps page confirms the published seven-district / 31-subdivision inventory and provides district/subdivision reference figures. It does not, in the reviewed page, provide an identified downloadable vector boundary file.
+- PBS's GIS documentation explicitly says administrative boundaries can change between censuses and that census boundaries are frozen for census operations. This confirms why census geography must be treated as a dated statistical reference, not automatically as the current legal boundary.
+- The PBS 2017 Sindh census report includes a Karachi Division map showing district boundaries, highways, railways, main roads, rivers/creeks/drains, water bodies and localities. Its source credit names Survey of Pakistan, Provincial Board of Revenue and PBS. It is a historical map reference, not vector geometry.
+- The Board of Revenue Sindh geodatabase page is a promising lead for Karachi cadastral/deh GIS, but the page was inaccessible during this review and no public district polygon download was confirmed.
+- An OCHA/WFP 2022 admin-boundary package is listed with shapefile and geodatabase downloads, but the catalog page says "No License Provided." It is not approved for use until underlying metadata and terms are checked.
+- The Sindh P&D map explicitly says it is incomplete and identifies OCHA boundaries with Keamari split from OSM. It remains comparison-only.
+
+Decision: no boundary dataset is approved as canonical yet. The next defensible step is obtaining a current official vector layer and its metadata/license from the relevant government GIS authority, then validating it against PBS and independent comparison layers.
+
+Sources:
+- Commissioner Office Karachi: https://commissionerkarachi.gos.pk/area-maps
+- PBS GIS: https://www.pbs.gov.pk/gis/
+- PBS 2017 Sindh report map: https://www.pbs.gov.pk/wp-content/uploads/2020/07/pcr_sindh.pdf#page=116
+- PBS data request route: https://www.pbs.gov.pk/data-information-request-form/
+- Board of Revenue GIS lead: https://bor.sindh.gov.pk/geodatabase
+- OCHA/WFP catalog: https://ckan.rimes.int/dataset/pakistan-subnational-administrative-boundaries

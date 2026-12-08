@@ -92,7 +92,8 @@ for side in (-1, 1):
         cube(f"Building mass | side {side} | {idx+1}",
              (x, y, height / 2), (depth, width, height), facade, 0.08)
         # Ground-floor shopfront/shutter facing the road.
-        face_x = side * (ROAD_WIDTH / 2 + SIDEWALK + 0.20)
+        # Keep facade details on the building's road-facing plane, not on the sidewalk.
+        face_x = side * (ROAD_WIDTH / 2 + SIDEWALK + 0.85)
         cube("Shop shutter / opening", (face_x, y, 1.55),
              (0.10, width * 0.58, 2.55), dark, 0.025)
         cube("Shop signboard placeholder", (face_x, y, 3.05),

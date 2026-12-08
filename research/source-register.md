@@ -334,3 +334,10 @@ The Karachi-specific OSM seven-district snapshot remains comparison-only. Its re
 - **Hold:** do not query/export feature records or use this layer until WFP confirms intended audience, sharing policy, permitted commercial use and whether a generalized non-sensitive extract can be supplied. If authorized, exclude sensitive operational/logistics fields unless separately approved.
 - The WFP GeoNode WFS/WMS capabilities endpoints could not be retrieved in the current inspection environment. The World Bank/ESA Feature Service REST metadata endpoint also could not be retrieved. Catalog-level existence and licensing are documented, but no geometry has been downloaded or inspected.
 - Detailed findings and handling rules: [WFP Pakistan Road Network Assessment](wfp-pakistan-road-network-assessment.md).
+
+
+### Independent Pakistan OSM road-processing mirror — 2026-12-08
+
+- A Miami University research directory exposes a Pakistan OSM PBF (about 149 MB) and preprocessed road GeoPackages (about 958 MB each), timestamped 2026-09-28: https://vision.csi.miamioh.edu/data/output/pakistan/
+- This may offer a convenient preprocessed comparison or extraction source, but it is not an authoritative road inventory. The files are OSM-derived; preserve ODbL attribution/share-alike analysis and confirm the processing repository/method and exact data vintage before relying on them.
+- No files downloaded or inspected. This is recorded as a convenience lead only, not a new primary candidate; do not let it delay the Karachi-specific acquisition milestone.

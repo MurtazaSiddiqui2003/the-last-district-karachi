@@ -52,3 +52,16 @@ A second, larger prototype generator is available:
 7. Save as `orangi_neighborhood_blockout_v001.blend`.
 
 The connected prototype is a separate scene generator; it does not replace the original single-street script. Its road widths, street arrangement, building positions, and pocket space are provisional gameplay-design assumptions. They must not be labelled as actual Orangi street geometry.
+
+
+---
+
+## Hardware compatibility note — December 2026
+
+A local test on the project's current development PC produced Blender's **Unsupported Graphics Card Configuration** message: the installed graphics stack does not expose the OpenGL 4.3 support required by Blender 5.3.
+
+Trying Blender 3.6 is not a guaranteed workaround. Blender 3.6 has a lower OpenGL baseline (3.3), but it still depends on a working graphics driver that exposes a compatible OpenGL version. A version downgrade cannot repair a missing or incompatible driver by itself.
+
+Until the exact GPU model and installed driver are identified, treat local Blender execution as **blocked / unverified**. Do not claim either generator has been run successfully on this machine. Keep the scripts and scene design work moving, but do not add heavy visual complexity based on uninspected renders.
+
+The project can continue through geography research, modular-kit specifications, road-network planning, asset naming, and engine-independent documentation. Return to Blender execution after the hardware/driver compatibility is diagnosed or a compatible machine is available.

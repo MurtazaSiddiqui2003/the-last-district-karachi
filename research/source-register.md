@@ -355,3 +355,20 @@ The Karachi-specific OSM seven-district snapshot remains comparison-only. Its re
 - Component count remains 484 at 1 m and 2 m, then falls to 469 at 5 m. Preserve original geometry; snapping/clustering must be a separate documented derivative.
 - These are endpoint-graph results only. They do not prove routing correctness, identify all intersections, or establish that disconnected components are errors. Bridge/tunnel/one-way/speed attributes remain unavailable in the source table.
 - Detailed results and caveats: [World Bank Transport 2017 — Endpoint Topology Audit](world-bank-transport-2017-topology-audit.md).
+
+
+### World Bank / ESA EO4SD Karachi transport geometry QA — 2026-12-08
+
+The 2017 road and node archives were downloaded and inspected without modifying the raw ZIPs. Follow-up endpoint and crossing audits are recorded in:
+- [First geometry inspection](world-bank-transport-2017-first-inspection.md)
+- [Endpoint topology audit](world-bank-transport-2017-topology-audit.md)
+- [Geometric crossing audit](world-bank-transport-2017-crossing-audit.md)
+
+The crossing audit found 3,830 endpoint–interior and 1,192 interior–interior point-intersection events among intersecting road-feature pairs. These are review candidates, not confirmed at-grade junctions. The source's bridge/tunnel fields are null, so automatic connection or splitting is not justified.
+
+Reusable tools:
+- [Dataset inspection](../tools/inspect_transport_dataset.py)
+- [Endpoint topology audit](../tools/audit_transport_topology.py)
+- [Geometric crossing detector](../tools/audit_transport_crossings.py)
+
+Status: useful licensed historical base for visual and geometric QA; not yet approved as the production gameplay road graph. Preserve the CC BY 4.0 attribution and validate coverage/currentness separately.

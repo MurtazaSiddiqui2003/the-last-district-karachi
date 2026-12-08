@@ -150,7 +150,7 @@ light.data.shape = 'DISK'
 light.data.size = 32
 
 scene = bpy.context.scene
-scene.render.engine = 'BLENDER_EEVEE_NEXT' if hasattr(bpy.types, "SceneEEVEE") else 'BLENDER_EEVEE'
+try:\n    scene.render.engine = 'BLENDER_EEVEE_NEXT'\nexcept TypeError:\n    scene.render.engine = 'BLENDER_EEVEE'
 scene.render.resolution_x = 1400
 scene.render.resolution_y = 1000
 scene.render.resolution_percentage = 100

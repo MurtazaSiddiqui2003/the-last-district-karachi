@@ -344,5 +344,5 @@ The Karachi-specific OSM seven-district snapshot remains comparison-only. Its re
 - Road classes: Locals 27,620; Secondary 1,495; Primary 389; Motorways 118. The dataset footprint is approximately 66.965297°E–67.252455°E and 24.749226°N–24.930582°N. This is a bounded urban extract, not full Karachi metropolitan/division coverage.
 - `MAXSPEED`, `ONEWAY`, `BRIDGE`, and `TUNNEL` fields are null throughout. Semantics of `CT_L2`, `FREQUENCY`, and `NODE` remain unverified. Full topology audit is still pending.
 - First inspection report: [World Bank Transport 2017 — First Inspection](world-bank-transport-2017-first-inspection.md).
-- First actual-geometry preview: [Karachi Transport Network 2017 Preview](../geography/previews/karachi-transport-network-2017-preview.svg).
+- A first actual-geometry SVG/PNG preview was generated in the working session for review; it has not yet been committed to the repository.
 - Preserve the source archives unchanged. Treat all edits and game-world adaptation as separate derivatives. Do not represent the 2017 extract as a current 2026 road inventory.

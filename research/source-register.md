@@ -336,8 +336,13 @@ The Karachi-specific OSM seven-district snapshot remains comparison-only. Its re
 - Detailed findings and handling rules: [WFP Pakistan Road Network Assessment](wfp-pakistan-road-network-assessment.md).
 
 
-### Independent Pakistan OSM road-processing mirror — 2026-12-08
+### World Bank / ESA Karachi transport geometry acquired and inspected — 2026-12-08
 
-- A Miami University research directory exposes a Pakistan OSM PBF (about 149 MB) and preprocessed road GeoPackages (about 958 MB each), timestamped 2026-09-28: https://vision.csi.miamioh.edu/data/output/pakistan/
-- This may offer a convenient preprocessed comparison or extraction source, but it is not an authoritative road inventory. The files are OSM-derived; preserve ODbL attribution/share-alike analysis and confirm the processing repository/method and exact data vintage before relying on them.
-- No files downloaded or inspected. This is recorded as a convenience lead only, not a new primary candidate; do not let it delay the Karachi-specific acquisition milestone.
+- Both catalog ZIP archives are now present in the repository under `raw-data/world-bank-transport-2017/`: `transport-network.zip` and `transport-nodes.zip`.
+- Archives were extracted and read successfully. Road layer: 29,622 LineString features; node layer: 22,558 Point features. Both use EPSG:32642 (WGS 84 / UTM zone 42N).
+- Initial geometry QA found zero null, empty or invalid geometries, zero duplicate IDs and zero exact duplicate geometries in either layer.
+- Road classes: Locals 27,620; Secondary 1,495; Primary 389; Motorways 118. The dataset footprint is approximately 66.965297°E–67.252455°E and 24.749226°N–24.930582°N. This is a bounded urban extract, not full Karachi metropolitan/division coverage.
+- `MAXSPEED`, `ONEWAY`, `BRIDGE`, and `TUNNEL` fields are null throughout. Semantics of `CT_L2`, `FREQUENCY`, and `NODE` remain unverified. Full topology audit is still pending.
+- First inspection report: [World Bank Transport 2017 — First Inspection](world-bank-transport-2017-first-inspection.md).
+- First actual-geometry preview: [Karachi Transport Network 2017 Preview](../geography/previews/karachi-transport-network-2017-preview.svg).
+- Preserve the source archives unchanged. Treat all edits and game-world adaptation as separate derivatives. Do not represent the 2017 extract as a current 2026 road inventory.

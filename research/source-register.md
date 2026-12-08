@@ -346,3 +346,12 @@ The Karachi-specific OSM seven-district snapshot remains comparison-only. Its re
 - First inspection report: [World Bank Transport 2017 — First Inspection](world-bank-transport-2017-first-inspection.md).
 - A first actual-geometry SVG/PNG preview was generated in the working session for review; it has not yet been committed to the repository.
 - Preserve the source archives unchanged. Treat all edits and game-world adaptation as separate derivatives. Do not represent the 2017 extract as a current 2026 road inventory.
+
+
+### World Bank / ESA Karachi transport endpoint topology audit — 2026-12-08
+
+- All 59,244 endpoints from the 29,622 road LineStrings have a nearest supplied node at exactly 0 m; the node layer is geometrically aligned with the road endpoints.
+- The 22,558 node features have unique coordinates. At 0.5 m clustering, the endpoint graph has 22,537 vertices, 29,622 edges and 484 connected components; the largest contains 12,886 vertices (57.18%).
+- Component count remains 484 at 1 m and 2 m, then falls to 469 at 5 m. Preserve original geometry; snapping/clustering must be a separate documented derivative.
+- These are endpoint-graph results only. They do not prove routing correctness, identify all intersections, or establish that disconnected components are errors. Bridge/tunnel/one-way/speed attributes remain unavailable in the source table.
+- Detailed results and caveats: [World Bank Transport 2017 — Endpoint Topology Audit](world-bank-transport-2017-topology-audit.md).

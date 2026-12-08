@@ -372,3 +372,23 @@ Reusable tools:
 - [Geometric crossing detector](../tools/audit_transport_crossings.py)
 
 Status: useful licensed historical base for visual and geometric QA; not yet approved as the production gameplay road graph. Preserve the CC BY 4.0 attribution and validate coverage/currentness separately.
+
+
+### Orangi Town boundary provenance — 2026-12-08
+
+A dedicated scope assessment now distinguishes the Commissioner-listed Orangi Town civil subdivision, TMC Orangi's UC-defined municipal jurisdiction, and historic Orangi Township/town-map extents. These are not assumed to be interchangeable.
+
+The Commissioner Office lists Orangi Town as a Karachi West subdivision with a published area of 9 km², but the reviewed page does not provide a downloadable polygon. The 2021 local-government delimitation copy defines TMC Orangi through specified Union Committees; this is a different boundary concept and its current legal status needs confirmation. SBCA, KDA and URC town maps are visual cross-checks only until their dates, source basis and reuse terms are verified.
+
+Assessment: [Orangi Town — Geographic Scope & Boundary Provenance v0.1](orangi-town-boundary-assessment.md)
+
+Decision: no Orangi boundary geometry is approved as canonical yet. Request current georeferenced civil-subdivision and TMC jurisdiction polygons, their effective dates/CRS/legal notifications, and commercial reuse terms before clipping the 2017 road data or freezing the first playable-area boundary.
+
+Sources:
+- Commissioner Office Karachi: https://commissionerkarachi.gos.pk/area-maps
+- 2021 local-government delimitation Gazette copy: https://urdu.arynews.tv/wp-content/uploads/2022/01/Delimitation-Gazette-December-31-2021-.pdf
+- TMC Orangi: https://tmcorangi.gos.pk/
+- SBCA town maps: https://sbca.gos.pk/Head-Quarter
+- KDA town maps: https://www.kda.gos.pk/contents/?id=94
+- PDMA Karachi West District Management Plan: https://pdma.gos.pk/Documents/District_Management_Plans/DMP%20Karachi%20West.pdf
+- URC town maps: https://urckarachi.org/tmc-district-west-maps/

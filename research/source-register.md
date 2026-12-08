@@ -392,3 +392,12 @@ Sources:
 - KDA town maps: https://www.kda.gos.pk/contents/?id=94
 - PDMA Karachi West District Management Plan: https://pdma.gos.pk/Documents/District_Management_Plans/DMP%20Karachi%20West.pdf
 - URC town maps: https://urckarachi.org/tmc-district-west-maps/
+
+
+### Orangi Town GIS data request prepared — 2026-12-08
+
+A draft request has been prepared, but **not sent**, for separate current georeferenced polygons for the Orangi Town civil subdivision and TMC Orangi jurisdiction. It asks for the governing notification, effective date, CRS, metadata, positional accuracy, maintaining authority and explicit commercial video-game adaptation/display/redistribution terms. It explicitly excludes personal, household, ownership, CNIC-linked and tax records.
+
+Draft: [Orangi Town GIS Boundary Data Request](orangi-town-gis-data-request-draft.md)
+
+No request has been sent and no boundary data has been received. Project owner approval is required before sending.

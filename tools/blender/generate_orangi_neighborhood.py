@@ -115,12 +115,12 @@ def frontage_x(label, x, y, width, depth, height, facade):
 
 # Main spine frontage rows. Gaps near connectors preserve junction visibility.
 main_frontages = [
-    (-57, -12, 10, 8, 8.0), (-42, -12, 11, 9, 10.0),
-    (-8, -12, 10, 8, 7.5), (9, -12, 12, 9, 10.5),
-    (48, -12, 11, 8, 8.5), (62, -12, 9, 8, 7.5),
-    (-57, 12, 10, 8, 8.5), (-42, 12, 11, 9, 10.0),
-    (-8, 12, 10, 8, 7.5), (9, 12, 12, 9, 10.5),
-    (48, 12, 11, 8, 8.5), (62, 12, 9, 8, 7.5),
+    (-57, -14, 10, 8, 8.0), (-42, -14, 11, 9, 10.0),
+    (-8, -14, 10, 8, 7.5), (9, -14, 12, 9, 10.5),
+    (48, -14, 11, 8, 8.5), (62, -14, 9, 8, 7.5),
+    (-57, 14, 10, 8, 8.5), (-42, 14, 11, 9, 10.0),
+    (-8, 14, 10, 8, 7.5), (9, 14, 12, 9, 10.5),
+    (48, 14, 11, 8, 8.5), (62, 14, 9, 8, 7.5),
 ]
 for i, (x, y, width, depth, height) in enumerate(main_frontages):
     frontage_x("Spine frontage %02d" % (i + 1), x, y, width, depth,
@@ -140,7 +140,7 @@ def frontage_y(label, x, y, width, depth, height, facade):
     cube(label + " | roof parapet", (x, y, height + 0.28),
          (depth, width, 0.56), facade, 0.03)
 
-for i, x in enumerate((-34, -16, 39, 57)):
+for i, x in enumerate((-35.5, -14.5, 40.5, 55.5)):
     for j, y in enumerate((-43, -25, 17, 51)):
         # Keep the upper cross-street junctions and plaza approach open.
         if y == 17 and x in (-16, 39):
